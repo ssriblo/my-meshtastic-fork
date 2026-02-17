@@ -1,0 +1,9951 @@
+1/9/26 6:58:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961491
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\317iP\030\025Pb$\032\030\215\f%\247\027ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923151
+longitude_i: 438592080
+altitude: 1549
+time: 1767970727
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:58:19 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 722506334
+rx_time: 1767970698
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\212\027ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\245\003"
+}
+
+Decoded Payload:
+{
+time: 1767970698
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 421
+}
+
+
+}
+
+1/9/26 6:58:18 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961490
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\316iP\030\025\356b$\032\030\215\f%\211\027ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923150
+longitude_i: 438592238
+altitude: 1549
+time: 1767970697
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:58:02 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 1421556776 (!54bb3c28)
+id: 3517863517
+rx_time: 1767970680
+hop_limit: 3
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "2\f\n\n8\260TZ\005GMT-4\252\006\bh\247\377?+\361\374\331"
+  request_id: 2291961489
+}
+
+Decoded Payload:
+{
+get_config_response {
+  device {
+    node_info_broadcast_secs: 10800
+    tzdef: "GMT-4"
+  }
+}
+session_passkey:<redacted>
+
+
+}
+
+1/9/26 6:58:01 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961489
+hop_limit: 3
+want_ack: true
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "(\000\252\006\b-\317F)\004\264x\330"
+  want_response: true
+}
+
+Decoded Payload:
+{
+get_config_request: DEVICE_CONFIG
+session_passkey:<redacted>
+
+
+}
+
+1/9/26 6:57:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961488
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\241iP\030\025\tc$\032\030\215\f%j\027ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923105
+longitude_i: 438592265
+altitude: 1549
+time: 1767970666
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:57:19 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2079653468
+rx_time: 1767970638
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rN\027ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\351\002"
+}
+
+Decoded Payload:
+{
+time: 1767970638
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 361
+}
+
+
+}
+
+1/9/26 6:57:16 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961487
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rfiP\030\025\026c$\032\030\215\f%K\027ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923046
+longitude_i: 438592278
+altitude: 1549
+time: 1767970635
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:56:44 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961486
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r jP\030\025\347b$\032\030\215\f%+\027ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923232
+longitude_i: 438592231
+altitude: 1549
+time: 1767970603
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:56:19 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3221458523
+rx_time: 1767970578
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\022\027ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\255\002"
+}
+
+Decoded Payload:
+{
+time: 1767970578
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 301
+}
+
+
+}
+
+1/9/26 6:56:13 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961485
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\021jP\030\025\345b$\032\030\215\f%\f\027ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923217
+longitude_i: 438592229
+altitude: 1549
+time: 1767970572
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:55:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961484
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\230iP\030\025\vc$\032\030\215\f%\355\026ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923096
+longitude_i: 438592267
+altitude: 1549
+time: 1767970541
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:55:19 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2366602842
+rx_time: 1767970518
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\326\026ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\361\001"
+}
+
+Decoded Payload:
+{
+time: 1767970518
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 241
+}
+
+
+}
+
+1/9/26 6:55:11 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961483
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r^jP\030\025\350b$\032\030\215\f%\316\026ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923294
+longitude_i: 438592232
+altitude: 1549
+time: 1767970510
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:54:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961482
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r[jP\030\025\317b$\032\030\215\f%\256\026ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923291
+longitude_i: 438592207
+altitude: 1549
+time: 1767970478
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:54:19 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2953826905
+rx_time: 1767970458
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\232\026ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\265\001"
+}
+
+Decoded Payload:
+{
+time: 1767970458
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 181
+}
+
+
+}
+
+1/9/26 6:54:09 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961481
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rYjP\030\025\344b$\032\030\215\f%\220\026ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923289
+longitude_i: 438592228
+altitude: 1549
+time: 1767970448
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:53:38 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961480
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rrjP\030\025\341b$\032\030\215\f%p\026ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923314
+longitude_i: 438592225
+altitude: 1549
+time: 1767970416
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:53:19 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1358909016
+rx_time: 1767970398
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r^\026ai\022\023\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(y"
+}
+
+Decoded Payload:
+{
+time: 1767970398
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 121
+}
+
+
+}
+
+1/9/26 6:53:05 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961479
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\272iP\030\025\fc$\032\030\215\f%Q\026ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923130
+longitude_i: 438592268
+altitude: 1549
+time: 1767970385
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:52:19 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1235762775
+rx_time: 1767970338
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\"\026ai2\032\b=\025\23560@\035\375\365;= \0028\001@\001`\230\313\vh\310\243\004"
+}
+
+Decoded Payload:
+{
+time: 1767970338
+local_stats {
+  uptime_seconds: 61
+  channel_utilization: 2.7533333
+  air_util_tx: 0.04588889
+  num_packets_tx: 2
+  num_online_nodes: 1
+  num_total_nodes: 1
+  heap_total_bytes: 189848
+  heap_free_bytes: 70088
+}
+
+
+}
+
+1/9/26 6:52:19 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3529099862
+rx_time: 1767970338
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\"\026ai\022\023\be\025\000\000\000\000\035\23560@%\375\365;=(="
+}
+
+Decoded Payload:
+{
+time: 1767970338
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 2.7533333
+  air_util_tx: 0.04588889
+  uptime_seconds: 61
+}
+
+
+}
+
+1/9/26 6:52:08 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961478
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\207jP\030\025\320b$\032\030\215\f%\030\026ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923335
+longitude_i: 438592208
+altitude: 1549
+time: 1767970328
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:52:07 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 1421556776 (!54bb3c28)
+id: 3608267349
+rx_time: 1767970326
+hop_limit: 3
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "2\0322\030\b\001\030\372\001 \v(\0058\003@\003H\001P\033`\001h\001\310\006\001\252\006\b-\317F)\004\264x\330"
+  request_id: 2291961477
+}
+
+Decoded Payload:
+{
+get_config_response {
+  lora {
+    use_preset: true
+    bandwidth: 250
+    spread_factor: 11
+    coding_rate: 5
+    region: EU_868
+    hop_limit: 3
+    tx_enabled: true
+    tx_power: 27
+    override_duty_cycle: true
+    sx126x_rx_boosted_gain: true
+    config_ok_to_mqtt: true
+  }
+}
+session_passkey:<redacted>
+
+
+}
+
+1/9/26 6:52:07 PM [Channel]
+settings {
+  psk: "\001"
+  module_settings {
+    position_precision: 13
+  }
+}
+role: PRIMARY
+
+
+1/9/26 6:52:07 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 1421556776 (!54bb3c28)
+id: 3212270164
+rx_time: 1767970325
+hop_limit: 3
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "\022\v\022\a\022\001\001:\002\b\r\030\001\252\006\b-\317F)\004\264x\330"
+  request_id: 2291961476
+}
+
+Decoded Payload:
+{
+get_channel_response {
+  settings {
+    psk: "\001"
+    module_settings {
+      position_precision: 13
+    }
+  }
+  role: PRIMARY
+}
+session_passkey:<redacted>
+
+
+}
+
+1/9/26 6:52:06 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961477
+hop_limit: 3
+want_ack: true
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "(\005"
+  want_response: true
+}
+
+Decoded Payload:
+{
+get_config_request: LORA_CONFIG
+
+
+}
+
+1/9/26 6:52:06 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961476
+hop_limit: 3
+want_ack: true
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "\b\001"
+  want_response: true
+}
+
+Decoded Payload:
+{
+get_channel_request: 1
+
+
+}
+
+1/9/26 6:52:04 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 4054080083
+rx_time: 1767970323
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%\023\026ai(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767970323
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:52:03 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961475
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\213jP\030\025\330b$\032\030\215\f%\021\026ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923339
+longitude_i: 438592216
+altitude: 1549
+time: 1767970321
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:51:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961474
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\003jP\030\025\300b$\032\030\215\f%\362\025ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923203
+longitude_i: 438592192
+altitude: 1549
+time: 1767970290
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:51:30 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 1421556776 (!54bb3c28)
+id: 3065615953
+rx_time: 1767970289
+hop_limit: 3
+priority: ACK
+decoded {
+  portnum: ROUTING_APP
+  payload: "\030\000"
+  request_id: 2291961473
+}
+
+Decoded Payload:
+{
+error_reason: NONE
+
+
+}
+
+1/9/26 6:51:30 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961473
+hop_limit: 3
+want_ack: true
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "\335\002\361\025ai"
+}
+
+Decoded Payload:
+{
+set_time_only: 1767970289
+
+
+}
+
+1/9/26 6:51:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961472
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: STORE_FORWARD_APP
+  payload: "\bA\032\005\bd\020\240\v"
+}
+
+Decoded Payload:
+{
+rr: CLIENT_HISTORY
+history {
+  history_messages: 100
+  window: 1440
+}
+
+
+}
+
+1/9/26 6:51:29 PM [NodeInfoComplete]
+69421
+
+1/9/26 6:51:29 PM [NodeInfo]
+num: 1421556776 (!54bb3c28)
+user {
+  id: "!54bb3c28"
+  long_name: "Meshtastic 3c28"
+  short_name: "3c28"
+  macaddr: "4\224T\273<("
+  hw_model: PRIVATE_HW
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  is_unmessagable: false
+}
+position {
+}
+is_favorite: true
+
+
+1/9/26 6:51:28 PM [ConfigOnlyComplete]
+69420
+
+1/9/26 6:51:28 PM [FileInfo]
+file_name: "/prefs/nodes.proto"
+size_bytes: 246
+
+
+1/9/26 6:51:28 PM [FileInfo]
+file_name: "/prefs/module.proto"
+size_bytes: 110
+
+
+1/9/26 6:51:28 PM [FileInfo]
+file_name: "/prefs/device.proto"
+size_bytes: 99
+
+
+1/9/26 6:51:28 PM [FileInfo]
+file_name: "/prefs/config.proto"
+size_bytes: 187
+
+
+1/9/26 6:51:28 PM [FileInfo]
+file_name: "/prefs/channels.proto"
+size_bytes: 57
+
+
+1/9/26 6:51:28 PM [ModuleConfig PAXCOUNTER]
+paxcounter {
+}
+
+
+1/9/26 6:51:28 PM [ModuleConfig DETECTION_SENSOR]
+detection_sensor {
+  minimum_broadcast_secs: 45
+  detection_trigger_type: LOGIC_HIGH
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig AMBIENT_LIGHTING]
+ambient_lighting {
+  current: 10
+  red: 187
+  green: 60
+  blue: 40
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig NEIGHBOR_INFO]
+neighbor_info {
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig REMOTE_HARDWARE]
+remote_hardware {
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig AUDIO]
+audio {
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig CANNED_MESSAGE]
+canned_message {
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig TELEMETRY]
+telemetry {
+  device_update_interval: 2147483647
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig RANGE_TEST]
+range_test {
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig STORE_FORWARD]
+store_forward {
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig EXTERNAL_NOTIFICATION]
+external_notification {
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig SERIAL]
+serial {
+}
+
+
+1/9/26 6:51:27 PM [ModuleConfig MQTT]
+mqtt {
+  address: "mqtt.meshtastic.org"
+  username: "meshdev"
+  password: "large4cats"
+  encryption_enabled: true
+  root: "msh/EU_868"
+  map_reporting_enabled: true
+  map_report_settings {
+    publish_interval_secs: 3600
+    should_report_location: true
+  }
+}
+
+
+1/9/26 6:51:26 PM [Config DEVICE_UI]
+device_ui {
+}
+
+
+1/9/26 6:51:26 PM [Config SESSIONKEY]
+sessionkey {
+}
+
+
+1/9/26 6:51:26 PM [Config SECURITY]
+security {
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  private_key: "\340\262y\037\255\177\245U\372-\321\377\373\2342h\233\307*J\222\264+\263^\237S\317\003~\023u"
+  serial_enabled: true
+}
+
+
+1/9/26 6:51:26 PM [Config BLUETOOTH]
+bluetooth {
+  enabled: true
+  mode: FIXED_PIN
+  fixed_pin: 123456
+}
+
+
+1/9/26 6:51:26 PM [Config LORA]
+lora {
+  use_preset: true
+  bandwidth: 250
+  spread_factor: 11
+  coding_rate: 5
+  region: EU_868
+  hop_limit: 3
+  tx_enabled: true
+  tx_power: 27
+  override_duty_cycle: true
+  sx126x_rx_boosted_gain: true
+  config_ok_to_mqtt: true
+}
+
+
+1/9/26 6:51:26 PM [Config DISPLAY]
+display {
+  screen_on_secs: 600
+}
+
+
+1/9/26 6:51:26 PM [Config NETWORK]
+network {
+  ntp_server: "meshtastic.pool.ntp.org"
+}
+
+
+1/9/26 6:51:26 PM [Config POWER]
+power {
+  wait_bluetooth_secs: 60
+  sds_secs: 4294967295
+  ls_secs: 300
+  min_wake_secs: 10
+}
+
+
+1/9/26 6:51:26 PM [Config POSITION]
+position {
+  position_broadcast_secs: 900
+  position_broadcast_smart_enabled: true
+  gps_update_interval: 120
+  position_flags: 811
+  broadcast_smart_minimum_distance: 100
+  broadcast_smart_minimum_interval_secs: 30
+  gps_mode: NOT_PRESENT
+}
+
+
+1/9/26 6:51:26 PM [Config DEVICE]
+device {
+  node_info_broadcast_secs: 10800
+  tzdef: "GMT-4"
+}
+
+
+1/9/26 6:51:26 PM [Channel]
+index: 7
+settings {
+}
+
+
+1/9/26 6:51:25 PM [Channel]
+index: 6
+settings {
+}
+
+
+1/9/26 6:51:25 PM [Channel]
+index: 5
+settings {
+}
+
+
+1/9/26 6:51:25 PM [Channel]
+index: 4
+settings {
+}
+
+
+1/9/26 6:51:25 PM [Channel]
+index: 3
+settings {
+}
+
+
+1/9/26 6:51:25 PM [Channel]
+index: 2
+settings {
+}
+
+
+1/9/26 6:51:25 PM [Channel]
+index: 1
+settings {
+}
+
+
+1/9/26 6:51:25 PM [Channel]
+settings {
+  psk: "\001"
+  module_settings {
+    position_precision: 13
+  }
+}
+role: PRIMARY
+
+
+1/9/26 6:51:25 PM [DeviceMetadata]
+firmware_version: "2.7.18.70f909d71"
+device_state_version: 24
+canShutdown: true
+hasWifi: true
+hasBluetooth: true
+position_flags: 811
+hw_model: PRIVATE_HW
+hasPKC: true
+excluded_modules: 1344
+
+
+1/9/26 6:51:25 PM [NodeInfo]
+num: 1421556776 (!54bb3c28)
+user {
+  id: "!54bb3c28"
+  long_name: "Meshtastic 3c28"
+  short_name: "3c28"
+  macaddr: "4\224T\273<("
+  hw_model: PRIVATE_HW
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  is_unmessagable: false
+}
+position {
+}
+is_favorite: true
+
+
+1/9/26 6:51:25 PM [DeviceUIConfig]
+screen_brightness: 153
+screen_timeout: 30
+
+
+1/9/26 6:51:25 PM [MyNodeInfo]
+my_node_num: 1421556776 (!54bb3c28)
+reboot_count: 80
+min_app_version: 30200
+pio_env: "l15"
+nodedb_count: 1
+
+
+1/9/26 6:45:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961471
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r?jP\030\025#c$\032\030\215\f%\242\024ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923263
+longitude_i: 438592291
+altitude: 1549
+time: 1767969954
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:45:37 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2776328875
+rx_time: 1767969936
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\220\024ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\351\002"
+}
+
+Decoded Payload:
+{
+time: 1767969936
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 361
+}
+
+
+}
+
+1/9/26 6:45:25 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961470
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\205jP\030\025\250b$\032\030\215\f%\204\024ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923333
+longitude_i: 438592168
+altitude: 1549
+time: 1767969924
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:44:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961469
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\"jP\030\025\270b$\032\030\215\f%d\024ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923234
+longitude_i: 438592184
+altitude: 1549
+time: 1767969892
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:44:37 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1832742570
+rx_time: 1767969876
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rT\024ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\255\002"
+}
+
+Decoded Payload:
+{
+time: 1767969876
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 301
+}
+
+
+}
+
+1/9/26 6:44:23 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961468
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rKjP\030\025\333b$\032\030\215\f%F\024ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923275
+longitude_i: 438592219
+altitude: 1549
+time: 1767969862
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:43:51 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961467
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\177jP\030\025\245b$\032\030\215\f%&\024ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923327
+longitude_i: 438592165
+altitude: 1549
+time: 1767969830
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:43:36 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1950056105
+rx_time: 1767969816
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\030\024ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\361\001"
+}
+
+Decoded Payload:
+{
+time: 1767969816
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 241
+}
+
+
+}
+
+1/9/26 6:43:20 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961466
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rBjP\030\025\270b$\032\030\215\f%\a\024ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923266
+longitude_i: 438592184
+altitude: 1549
+time: 1767969799
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:42:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961465
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rzjP\030\025\254b$\032\030\215\f%\350\023ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923322
+longitude_i: 438592172
+altitude: 1549
+time: 1767969768
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:42:36 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 707450536
+rx_time: 1767969756
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\334\023ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\265\001"
+}
+
+Decoded Payload:
+{
+time: 1767969756
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 181
+}
+
+
+}
+
+1/9/26 6:41:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961464
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\224jP\030\025{b$\032\030\215\f%\256\023ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923348
+longitude_i: 438592123
+altitude: 1549
+time: 1767969710
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:41:37 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2919617191
+rx_time: 1767969696
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\240\023ai\022\023\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(y"
+}
+
+Decoded Payload:
+{
+time: 1767969696
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 121
+}
+
+
+}
+
+1/9/26 6:41:20 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961463
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rmjP\030\025\371b$\032\030\215\f%\220\023ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923309
+longitude_i: 438592249
+altitude: 1549
+time: 1767969680
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:40:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961462
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rpjP\030\025\350b$\032\030\215\f%q\023ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923312
+longitude_i: 438592232
+altitude: 1549
+time: 1767969649
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:40:36 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3512966822
+rx_time: 1767969636
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rd\023ai2\032\b=\025\23560@\035\375\365;= \0028\001@\001`\250\313\vh\360\243\004"
+}
+
+Decoded Payload:
+{
+time: 1767969636
+local_stats {
+  uptime_seconds: 61
+  channel_utilization: 2.7533333
+  air_util_tx: 0.04588889
+  num_packets_tx: 2
+  num_online_nodes: 1
+  num_total_nodes: 1
+  heap_total_bytes: 189864
+  heap_free_bytes: 70128
+}
+
+
+}
+
+1/9/26 6:40:36 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3446257317
+rx_time: 1767969636
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rd\023ai\022\023\be\025\000\000\000\000\035\23560@%\375\365;=(="
+}
+
+Decoded Payload:
+{
+time: 1767969636
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 2.7533333
+  air_util_tx: 0.04588889
+  uptime_seconds: 61
+}
+
+
+}
+
+1/9/26 6:40:22 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2472455844
+rx_time: 1767969621
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%U\023ai(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767969621
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:40:21 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961461
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\024jP\030\025\334b$\032\030\215\f%S\023ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923220
+longitude_i: 438592220
+altitude: 1549
+time: 1767969619
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:39:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961460
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rLjP\030\025\304b$\032\030\215\f%5\023ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923276
+longitude_i: 438592196
+altitude: 1549
+time: 1767969589
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:39:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 1421556776 (!54bb3c28)
+id: 1258219170
+rx_time: 1767969588
+hop_limit: 3
+priority: ACK
+decoded {
+  portnum: ROUTING_APP
+  payload: "\030\000"
+  request_id: 2291961459
+}
+
+Decoded Payload:
+{
+error_reason: NONE
+
+
+}
+
+1/9/26 6:39:48 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961459
+hop_limit: 3
+want_ack: true
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "\335\0024\023ai"
+}
+
+Decoded Payload:
+{
+set_time_only: 1767969588
+
+
+}
+
+1/9/26 6:39:48 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961458
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: STORE_FORWARD_APP
+  payload: "\bA\032\005\bd\020\240\v"
+}
+
+Decoded Payload:
+{
+rr: CLIENT_HISTORY
+history {
+  history_messages: 100
+  window: 1440
+}
+
+
+}
+
+1/9/26 6:39:48 PM [NodeInfoComplete]
+69421
+
+1/9/26 6:39:47 PM [NodeInfo]
+num: 1421556776 (!54bb3c28)
+user {
+  id: "!54bb3c28"
+  long_name: "Meshtastic 3c28"
+  short_name: "3c28"
+  macaddr: "4\224T\273<("
+  hw_model: PRIVATE_HW
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  is_unmessagable: false
+}
+position {
+}
+is_favorite: true
+
+
+1/9/26 6:39:46 PM [ConfigOnlyComplete]
+69420
+
+1/9/26 6:39:46 PM [FileInfo]
+file_name: "/prefs/nodes.proto"
+size_bytes: 246
+
+
+1/9/26 6:39:46 PM [FileInfo]
+file_name: "/prefs/module.proto"
+size_bytes: 110
+
+
+1/9/26 6:39:46 PM [FileInfo]
+file_name: "/prefs/device.proto"
+size_bytes: 99
+
+
+1/9/26 6:39:46 PM [FileInfo]
+file_name: "/prefs/config.proto"
+size_bytes: 187
+
+
+1/9/26 6:39:46 PM [FileInfo]
+file_name: "/prefs/channels.proto"
+size_bytes: 57
+
+
+1/9/26 6:39:46 PM [ModuleConfig PAXCOUNTER]
+paxcounter {
+}
+
+
+1/9/26 6:39:46 PM [ModuleConfig DETECTION_SENSOR]
+detection_sensor {
+  minimum_broadcast_secs: 45
+  detection_trigger_type: LOGIC_HIGH
+}
+
+
+1/9/26 6:39:46 PM [ModuleConfig AMBIENT_LIGHTING]
+ambient_lighting {
+  current: 10
+  red: 187
+  green: 60
+  blue: 40
+}
+
+
+1/9/26 6:39:46 PM [ModuleConfig NEIGHBOR_INFO]
+neighbor_info {
+}
+
+
+1/9/26 6:39:46 PM [ModuleConfig REMOTE_HARDWARE]
+remote_hardware {
+}
+
+
+1/9/26 6:39:45 PM [ModuleConfig AUDIO]
+audio {
+}
+
+
+1/9/26 6:39:45 PM [ModuleConfig CANNED_MESSAGE]
+canned_message {
+}
+
+
+1/9/26 6:39:45 PM [ModuleConfig TELEMETRY]
+telemetry {
+  device_update_interval: 2147483647
+}
+
+
+1/9/26 6:39:45 PM [ModuleConfig RANGE_TEST]
+range_test {
+}
+
+
+1/9/26 6:39:45 PM [ModuleConfig STORE_FORWARD]
+store_forward {
+}
+
+
+1/9/26 6:39:45 PM [ModuleConfig EXTERNAL_NOTIFICATION]
+external_notification {
+}
+
+
+1/9/26 6:39:45 PM [ModuleConfig SERIAL]
+serial {
+}
+
+
+1/9/26 6:39:45 PM [ModuleConfig MQTT]
+mqtt {
+  address: "mqtt.meshtastic.org"
+  username: "meshdev"
+  password: "large4cats"
+  encryption_enabled: true
+  root: "msh/EU_868"
+  map_reporting_enabled: true
+  map_report_settings {
+    publish_interval_secs: 3600
+    should_report_location: true
+  }
+}
+
+
+1/9/26 6:39:45 PM [Config DEVICE_UI]
+device_ui {
+}
+
+
+1/9/26 6:39:45 PM [Config SESSIONKEY]
+sessionkey {
+}
+
+
+1/9/26 6:39:45 PM [Config SECURITY]
+security {
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  private_key: "\340\262y\037\255\177\245U\372-\321\377\373\2342h\233\307*J\222\264+\263^\237S\317\003~\023u"
+  serial_enabled: true
+}
+
+
+1/9/26 6:39:44 PM [Config BLUETOOTH]
+bluetooth {
+  enabled: true
+  mode: FIXED_PIN
+  fixed_pin: 123456
+}
+
+
+1/9/26 6:39:44 PM [Config LORA]
+lora {
+  use_preset: true
+  bandwidth: 250
+  spread_factor: 11
+  coding_rate: 5
+  region: EU_868
+  hop_limit: 3
+  tx_enabled: true
+  tx_power: 27
+  override_duty_cycle: true
+  sx126x_rx_boosted_gain: true
+  config_ok_to_mqtt: true
+}
+
+
+1/9/26 6:39:44 PM [Config DISPLAY]
+display {
+  screen_on_secs: 600
+}
+
+
+1/9/26 6:39:44 PM [Config NETWORK]
+network {
+  ntp_server: "meshtastic.pool.ntp.org"
+}
+
+
+1/9/26 6:39:44 PM [Config POWER]
+power {
+  wait_bluetooth_secs: 60
+  sds_secs: 4294967295
+  ls_secs: 300
+  min_wake_secs: 10
+}
+
+
+1/9/26 6:39:44 PM [Config POSITION]
+position {
+  position_broadcast_secs: 900
+  position_broadcast_smart_enabled: true
+  gps_update_interval: 120
+  position_flags: 811
+  broadcast_smart_minimum_distance: 100
+  broadcast_smart_minimum_interval_secs: 30
+  gps_mode: NOT_PRESENT
+}
+
+
+1/9/26 6:39:44 PM [Config DEVICE]
+device {
+  node_info_broadcast_secs: 10800
+  tzdef: "GMT-4"
+}
+
+
+1/9/26 6:39:44 PM [Channel]
+index: 7
+settings {
+}
+
+
+1/9/26 6:39:44 PM [Channel]
+index: 6
+settings {
+}
+
+
+1/9/26 6:39:44 PM [Channel]
+index: 5
+settings {
+}
+
+
+1/9/26 6:39:44 PM [Channel]
+index: 4
+settings {
+}
+
+
+1/9/26 6:39:43 PM [Channel]
+index: 3
+settings {
+}
+
+
+1/9/26 6:39:43 PM [Channel]
+index: 2
+settings {
+}
+
+
+1/9/26 6:39:43 PM [Channel]
+index: 1
+settings {
+}
+
+
+1/9/26 6:39:43 PM [Channel]
+settings {
+  psk: "\001"
+  module_settings {
+    position_precision: 13
+  }
+}
+role: PRIMARY
+
+
+1/9/26 6:39:43 PM [DeviceMetadata]
+firmware_version: "2.7.18.70f909d71"
+device_state_version: 24
+canShutdown: true
+hasWifi: true
+hasBluetooth: true
+position_flags: 811
+hw_model: PRIVATE_HW
+hasPKC: true
+excluded_modules: 1344
+
+
+1/9/26 6:39:43 PM [NodeInfo]
+num: 1421556776 (!54bb3c28)
+user {
+  id: "!54bb3c28"
+  long_name: "Meshtastic 3c28"
+  short_name: "3c28"
+  macaddr: "4\224T\273<("
+  hw_model: PRIVATE_HW
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  is_unmessagable: false
+}
+position {
+}
+is_favorite: true
+
+
+1/9/26 6:39:43 PM [DeviceUIConfig]
+screen_brightness: 153
+screen_timeout: 30
+
+
+1/9/26 6:39:43 PM [MyNodeInfo]
+my_node_num: 1421556776 (!54bb3c28)
+reboot_count: 79
+min_app_version: 30200
+pio_env: "l15"
+nodedb_count: 1
+
+
+1/9/26 6:34:33 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961457
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\322iP\030\025\340b$\032\030\215\f%\370\021ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923154
+longitude_i: 438592224
+altitude: 1549
+time: 1767969272
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:34:02 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961456
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\322iP\030\025\340b$\032\030\215\f%\331\021ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923154
+longitude_i: 438592224
+altitude: 1549
+time: 1767969241
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:33:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 962017941
+rx_time: 1767969227
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\313\021ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\001L\n>(\306Y"
+}
+
+Decoded Payload:
+{
+time: 1767969227
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.13505556
+  uptime_seconds: 11462
+}
+
+
+}
+
+1/9/26 6:33:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961455
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\315iP\030\025\341b$\032\030\215\f%\272\021ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923149
+longitude_i: 438592225
+altitude: 1549
+time: 1767969210
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:33:00 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961454
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\262iP\030\025\373b$\032\030\215\f%\233\021ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923122
+longitude_i: 438592251
+altitude: 1549
+time: 1767969179
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:32:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1566870164
+rx_time: 1767969167
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\217\021ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\001L\n>(\212Y"
+}
+
+Decoded Payload:
+{
+time: 1767969167
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.13505556
+  uptime_seconds: 11402
+}
+
+
+}
+
+1/9/26 6:32:28 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961453
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\022jP\030\025\320b$\032\030\215\f%|\021ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923218
+longitude_i: 438592208
+altitude: 1549
+time: 1767969148
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:31:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961452
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\315iP\030\025\341b$\032\030\215\f%]\021ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923149
+longitude_i: 438592225
+altitude: 1549
+time: 1767969117
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:31:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 4273227411
+rx_time: 1767969107
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rS\021ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\001L\n>(\316X"
+}
+
+Decoded Payload:
+{
+time: 1767969107
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.13505556
+  uptime_seconds: 11342
+}
+
+
+}
+
+1/9/26 6:31:26 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961451
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\272iP\030\025\357b$\032\030\215\f%=\021ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923130
+longitude_i: 438592239
+altitude: 1549
+time: 1767969085
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:30:55 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961450
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\315iP\030\025\341b$\032\030\215\f%\036\021ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923149
+longitude_i: 438592225
+altitude: 1549
+time: 1767969054
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:30:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2361174674
+rx_time: 1767969047
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\027\021ai\022\024\be\025\000\000\000\000\035\303\365\210?%\001L\n>(\222X"
+}
+
+Decoded Payload:
+{
+time: 1767969047
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 1.07
+  air_util_tx: 0.13505556
+  uptime_seconds: 11282
+}
+
+
+}
+
+1/9/26 6:30:32 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2934018705
+rx_time: 1767969031
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%\a\021ai(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767969031
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:30:24 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961449
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\'jP\030\025\312b$\032\030\215\f%\377\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923239
+longitude_i: 438592202
+altitude: 1549
+time: 1767969023
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:29:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961448
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\272iP\030\025\357b$\032\030\215\f%\340\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923130
+longitude_i: 438592239
+altitude: 1549
+time: 1767968992
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:29:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 4043998864
+rx_time: 1767968987
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\333\020ai2\026\b\326W\0354\022\360= \0208\001@\001`\230\313\vh\200\243\004"
+}
+
+Decoded Payload:
+{
+time: 1767968987
+local_stats {
+  uptime_seconds: 11222
+  air_util_tx: 0.11722222
+  num_packets_tx: 16
+  num_online_nodes: 1
+  num_total_nodes: 1
+  heap_total_bytes: 189848
+  heap_free_bytes: 70016
+}
+
+
+}
+
+1/9/26 6:29:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1574134415
+rx_time: 1767968987
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\333\020ai\022\024\be\025\000\000\000\000\035\000\000\000\000%4\022\360=(\326W"
+}
+
+Decoded Payload:
+{
+time: 1767968987
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.11722222
+  uptime_seconds: 11222
+}
+
+
+}
+
+1/9/26 6:29:21 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961447
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\363iP\030\025\312b$\032\030\215\f%\300\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923187
+longitude_i: 438592202
+altitude: 1549
+time: 1767968960
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:28:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961446
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\322iP\030\025\340b$\032\030\215\f%\241\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923154
+longitude_i: 438592224
+altitude: 1549
+time: 1767968929
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:28:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2363479694
+rx_time: 1767968927
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\237\020ai\022\024\be\025\000\000\000\000\035\000\000\000\000%4\022\360=(\232W"
+}
+
+Decoded Payload:
+{
+time: 1767968927
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.11722222
+  uptime_seconds: 11162
+}
+
+
+}
+
+1/9/26 6:28:19 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961445
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\371iP\030\025\320b$\032\030\215\f%\202\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923193
+longitude_i: 438592208
+altitude: 1549
+time: 1767968898
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:27:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 315556493
+rx_time: 1767968867
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rc\020ai\022\024\be\025\000\000\000\000\035\000\000\000\000%4\022\360=(\336V"
+}
+
+Decoded Payload:
+{
+time: 1767968867
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.11722222
+  uptime_seconds: 11102
+}
+
+
+}
+
+1/9/26 6:27:48 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961444
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\262iP\030\025\373b$\032\030\215\f%c\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923122
+longitude_i: 438592251
+altitude: 1549
+time: 1767968867
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:27:16 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961443
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\322iP\030\025\336b$\032\030\215\f%C\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923154
+longitude_i: 438592222
+altitude: 1549
+time: 1767968835
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:26:49 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3610210956
+rx_time: 1767968807
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\'\020ai\022\024\be\025\000\000\000\000\035\000\000\000\000%4\022\360=(\242V"
+}
+
+Decoded Payload:
+{
+time: 1767968807
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.11722222
+  uptime_seconds: 11042
+}
+
+
+}
+
+1/9/26 6:26:45 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961442
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\264iP\030\025\362b$\032\030\215\f%$\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923124
+longitude_i: 438592242
+altitude: 1549
+time: 1767968804
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:26:14 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961441
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\360iP\030\025\326b$\032\030\215\f%\005\020ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923184
+longitude_i: 438592214
+altitude: 1549
+time: 1767968773
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:25:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3428131467
+rx_time: 1767968747
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\353\017ai\022\024\be\025\000\000\000\000\035\000\000\000\000%4\022\360=(\346U"
+}
+
+Decoded Payload:
+{
+time: 1767968747
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.11722222
+  uptime_seconds: 10982
+}
+
+
+}
+
+1/9/26 6:25:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961440
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\315iP\030\025\341b$\032\030\215\f%\345\017ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923149
+longitude_i: 438592225
+altitude: 1549
+time: 1767968741
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:25:12 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961439
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\371iP\030\025\320b$\032\030\215\f%\307\017ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923193
+longitude_i: 438592208
+altitude: 1549
+time: 1767968711
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:24:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 4083613322
+rx_time: 1767968687
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\257\017ai\022\024\be\025\000\000\000\000\035\000\000\000\000%4\022\360=(\252U"
+}
+
+Decoded Payload:
+{
+time: 1767968687
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.11722222
+  uptime_seconds: 10922
+}
+
+
+}
+
+1/9/26 6:24:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961438
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\362iP\030\025\317b$\032\030\215\f%\250\017ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923186
+longitude_i: 438592207
+altitude: 1549
+time: 1767968680
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:24:09 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961437
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\313iP\030\025\350b$\032\030\215\f%\210\017ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923147
+longitude_i: 438592232
+altitude: 1549
+time: 1767968648
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:23:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 590310025
+rx_time: 1767968627
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rs\017ai\022\024\be\025\000\000\000\000\035ww\327?%4\022\360=(\356T"
+}
+
+Decoded Payload:
+{
+time: 1767968627
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 1.6833333
+  air_util_tx: 0.11722222
+  uptime_seconds: 10862
+}
+
+
+}
+
+1/9/26 6:23:38 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961436
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r~jP\030\025\275b$\032\030\215\f%i\017ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923326
+longitude_i: 438592189
+altitude: 1549
+time: 1767968617
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:23:07 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961435
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rzjP\030\025\305b$\032\030\215\f%J\017ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923322
+longitude_i: 438592197
+altitude: 1549
+time: 1767968586
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:22:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2427787911
+rx_time: 1767968567
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r7\017ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\321\"\333=(\262T"
+}
+
+Decoded Payload:
+{
+time: 1767968567
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.107
+  uptime_seconds: 10802
+}
+
+
+}
+
+1/9/26 6:22:36 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961434
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\ryjP\030\025\310b$\032\030\215\f%+\017ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923321
+longitude_i: 438592200
+altitude: 1549
+time: 1767968555
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:22:04 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961433
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\ryjP\030\025\310b$\032\030\215\f%\f\017ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923321
+longitude_i: 438592200
+altitude: 1549
+time: 1767968524
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:21:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3872914054
+rx_time: 1767968507
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\373\016ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\321\"\333=(\366S"
+}
+
+Decoded Payload:
+{
+time: 1767968507
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.107
+  uptime_seconds: 10742
+}
+
+
+}
+
+1/9/26 6:21:33 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961432
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rJiP\030\025\004c$\032\030\215\f%\355\016ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923018
+longitude_i: 438592260
+altitude: 1549
+time: 1767968493
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:21:02 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961431
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r|jP\030\025\302b$\032\030\215\f%\315\016ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923324
+longitude_i: 438592194
+altitude: 1549
+time: 1767968461
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:20:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2941018757
+rx_time: 1767968447
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\277\016ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\321\"\333=(\272S"
+}
+
+Decoded Payload:
+{
+time: 1767968447
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.107
+  uptime_seconds: 10682
+}
+
+
+}
+
+1/9/26 6:20:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961430
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r|jP\030\025\302b$\032\030\215\f%\256\016ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923324
+longitude_i: 438592194
+altitude: 1549
+time: 1767968430
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:19:59 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961429
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r~jP\030\025\275b$\032\030\215\f%\217\016ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923326
+longitude_i: 438592189
+altitude: 1549
+time: 1767968399
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:19:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2617888388
+rx_time: 1767968387
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\203\016ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\321\"\333=(\375R"
+}
+
+Decoded Payload:
+{
+time: 1767968387
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.107
+  uptime_seconds: 10621
+}
+
+
+}
+
+1/9/26 6:19:28 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961428
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rwjP\030\025\311b$\032\030\215\f%o\016ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923319
+longitude_i: 438592201
+altitude: 1549
+time: 1767968367
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:18:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961427
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r~jP\030\025\275b$\032\030\215\f%P\016ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923326
+longitude_i: 438592189
+altitude: 1549
+time: 1767968336
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:18:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2780849795
+rx_time: 1767968327
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rG\016ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\321\"\333=(\301R"
+}
+
+Decoded Payload:
+{
+time: 1767968327
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.107
+  uptime_seconds: 10561
+}
+
+
+}
+
+1/9/26 6:18:26 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961426
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\ryjP\030\025\271b$\032\030\215\f%1\016ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923321
+longitude_i: 438592185
+altitude: 1549
+time: 1767968305
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:17:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961425
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rzjP\030\025\305b$\032\030\215\f%\022\016ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923322
+longitude_i: 438592197
+altitude: 1549
+time: 1767968274
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:17:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1619749506
+rx_time: 1767968267
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\v\016ai\022\024\be\025\000\000\000\000\035\000\000\000\000%\321\"\333=(\205R"
+}
+
+Decoded Payload:
+{
+time: 1767968267
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.107
+  uptime_seconds: 10501
+}
+
+
+}
+
+1/9/26 6:17:23 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961424
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\ryjP\030\025\316b$\032\030\215\f%\363\rai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923321
+longitude_i: 438592206
+altitude: 1549
+time: 1767968243
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:16:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961423
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\ryjP\030\025\310b$\032\030\215\f%\323\rai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923321
+longitude_i: 438592200
+altitude: 1549
+time: 1767968211
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:16:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3250218625
+rx_time: 1767968206
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\316\rai\022\024\be\025\000\000\000\000\035\000\000\000\000%\321\"\333=(\311Q"
+}
+
+Decoded Payload:
+{
+time: 1767968206
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.107
+  uptime_seconds: 10441
+}
+
+
+}
+
+1/9/26 6:16:15 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961422
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\344jP\030\025\253]$\032\030\215\f%\257\rai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923428
+longitude_i: 438590891
+altitude: 1549
+time: 1767968175
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:15:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1732007552
+rx_time: 1767968146
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\222\rai\022\024\be\025\000\000\000\000\035\303\365\b@%\321\"\333=(\215Q"
+}
+
+Decoded Payload:
+{
+time: 1767968146
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 2.14
+  air_util_tx: 0.107
+  uptime_seconds: 10381
+}
+
+
+}
+
+1/9/26 6:15:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961421
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\340jP\030\025o^$\032\030\215\f%\216\rai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923424
+longitude_i: 438591087
+altitude: 1549
+time: 1767968142
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:15:32 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2949499519
+rx_time: 1767968130
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%\202\rai(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767968130
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:15:12 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961420
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\203jP\030\025d[$\032\030\215\f%p\rai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923331
+longitude_i: 438590308
+altitude: 1549
+time: 1767968112
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:15:02 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 449407614
+rx_time: 1767968100
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000L\030\025\000\000$\032\030\210\f%d\rai(\003x\001\200\001\332\002\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 407633920
+longitude_i: 438566912
+altitude: 1544
+time: 1767968100
+location_source: LOC_EXTERNAL
+ground_speed: 1
+ground_track: 346
+precision_bits: 13
+
+
+}
+
+1/9/26 6:15:01 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 1421556776 (!54bb3c28)
+id: 1624736381
+rx_time: 1767968099
+hop_limit: 3
+priority: ACK
+decoded {
+  portnum: ROUTING_APP
+  payload: "\030\000"
+  request_id: 2291961418
+}
+
+Decoded Payload:
+{
+error_reason: NONE
+
+
+}
+
+1/9/26 6:15:01 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961419
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\277jP\030\025\347e$\032\030\215\f%R\rai(\003H\314\030x\000\200\0012"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923391
+longitude_i: 438592999
+altitude: 1549
+time: 1767968082
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 50
+
+
+}
+
+1/9/26 6:15:00 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961418
+hop_limit: 3
+want_ack: true
+priority: RELIABLE
+decoded {
+  portnum: ADMIN_APP
+  payload: "\335\002D\rai"
+}
+
+Decoded Payload:
+{
+set_time_only: 1767968068
+
+
+}
+
+1/9/26 6:15:00 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961417
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: STORE_FORWARD_APP
+  payload: "\bA\032\005\bd\020\240\v"
+}
+
+Decoded Payload:
+{
+rr: CLIENT_HISTORY
+history {
+  history_messages: 100
+  window: 1440
+}
+
+
+}
+
+1/9/26 6:15:00 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961416
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\017bP\030\025\004`$\032\030\214\f%4\rai(\003H\310\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407921167
+longitude_i: 438591492
+altitude: 1548
+time: 1767968052
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:15:00 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961415
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r5eP\030\025\306Z$\032\030\214\f%\026\rai(\003H\310\030x\001\200\001\322\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407921973
+longitude_i: 438590150
+altitude: 1548
+time: 1767968022
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 338
+
+
+}
+
+1/9/26 6:15:00 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961414
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\336WP\030\025\211l$\032\030\214\f%\370\fai(\003H\310\030x\001\200\001\276\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407918558
+longitude_i: 438594697
+altitude: 1548
+time: 1767967992
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 318
+
+
+}
+
+1/9/26 6:15:00 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961413
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rHNP\030\025_t$\032\030\214\f%\332\fai(\003H\312\030x\001\200\001\245\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407916104
+longitude_i: 438596703
+altitude: 1548
+time: 1767967962
+location_source: LOC_EXTERNAL
+altitude_hae: 1573
+ground_speed: 1
+ground_track: 293
+
+
+}
+
+1/9/26 6:15:00 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961412
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\224FP\030\025\327}$\032\030\213\f%\273\fai(\003H\310\030x\001\200\001\016"
+}
+
+Decoded Payload:
+{
+latitude_i: 407914132
+longitude_i: 438599127
+altitude: 1547
+time: 1767967931
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 14
+
+
+}
+
+1/9/26 6:14:59 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961411
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rM<P\030\025\274x$\032\030\213\f%\235\fai(\003H\310\030x\001\200\001 "
+}
+
+Decoded Payload:
+{
+latitude_i: 407911501
+longitude_i: 438597820
+altitude: 1547
+time: 1767967901
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 32
+
+
+}
+
+1/9/26 6:14:59 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961410
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r1-P\030\0252n$\032\030\213\f%\177\fai(\003H\310\030x\001\200\001\027"
+}
+
+Decoded Payload:
+{
+latitude_i: 407907633
+longitude_i: 438595122
+altitude: 1547
+time: 1767967871
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 23
+
+
+}
+
+1/9/26 6:14:59 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961409
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\336\035P\030\025\332b$\032\030\213\f%b\fai(\003H\306\030x\000\200\001\t"
+}
+
+Decoded Payload:
+{
+latitude_i: 407903710
+longitude_i: 438592218
+altitude: 1547
+time: 1767967842
+location_source: LOC_EXTERNAL
+altitude_hae: 1571
+ground_speed: 0
+ground_track: 9
+
+
+}
+
+1/9/26 6:14:59 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961408
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\004\016P\030\025\304\\$\032\030\212\f%C\fai(\003H\306\030x\001\200\001\006"
+}
+
+Decoded Payload:
+{
+latitude_i: 407899652
+longitude_i: 438590660
+altitude: 1546
+time: 1767967811
+location_source: LOC_EXTERNAL
+altitude_hae: 1571
+ground_speed: 1
+ground_track: 6
+
+
+}
+
+1/9/26 6:14:59 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961407
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rF\001P\030\025\242^$\032\030\212\f%%\fai(\003H\304\030x\001\200\001\333\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407896390
+longitude_i: 438591138
+altitude: 1546
+time: 1767967781
+location_source: LOC_EXTERNAL
+altitude_hae: 1570
+ground_speed: 1
+ground_track: 347
+
+
+}
+
+1/9/26 6:14:59 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961406
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r`\360O\030\025@]$\032\030\211\f%\t\fai(\003H\304\030x\001\200\001\274\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407892064
+longitude_i: 438590784
+altitude: 1545
+time: 1767967753
+location_source: LOC_EXTERNAL
+altitude_hae: 1570
+ground_speed: 1
+ground_track: 316
+
+
+}
+
+1/9/26 6:14:59 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961405
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r3\340O\030\025\216]$\032\030\211\f%\351\vai(\003H\302\030x\001\200\001\343\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407887923
+longitude_i: 438590862
+altitude: 1545
+time: 1767967721
+location_source: LOC_EXTERNAL
+altitude_hae: 1569
+ground_speed: 1
+ground_track: 355
+
+
+}
+
+1/9/26 6:14:58 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961404
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rq\325O\030\025$Y$\032\030\210\f%\313\vai(\003H\302\030x\002\200\001B"
+}
+
+Decoded Payload:
+{
+latitude_i: 407885169
+longitude_i: 438589732
+altitude: 1544
+time: 1767967691
+location_source: LOC_EXTERNAL
+altitude_hae: 1569
+ground_speed: 2
+ground_track: 66
+
+
+}
+
+1/9/26 6:14:58 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961403
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rq\313O\030\025\344C$\032\030\210\f%\255\vai(\003H\302\030x\000\200\001\343\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407882609
+longitude_i: 438584292
+altitude: 1544
+time: 1767967661
+location_source: LOC_EXTERNAL
+altitude_hae: 1569
+ground_speed: 0
+ground_track: 355
+
+
+}
+
+1/9/26 6:14:58 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961402
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rT\273O\030\025f@$\032\030\210\f%\217\vai(\003H\300\030x\001\200\001\332\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407878484
+longitude_i: 438583398
+altitude: 1544
+time: 1767967631
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 1
+ground_track: 346
+
+
+}
+
+1/9/26 6:14:58 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961401
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\242\274O\030\025\252A$\032\030\210\f%q\vai(\003H\300\030x\002\200\001\336\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407878818
+longitude_i: 438583722
+altitude: 1544
+time: 1767967601
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 2
+ground_track: 350
+
+
+}
+
+1/9/26 6:14:58 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961400
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\032\256O\030\025??$\032\030\207\f%S\vai(\003H\300\030x\001\200\001\024"
+}
+
+Decoded Payload:
+{
+latitude_i: 407875098
+longitude_i: 438583103
+altitude: 1543
+time: 1767967571
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 1
+ground_track: 20
+
+
+}
+
+1/9/26 6:14:58 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961399
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r2\243O\030\025\0343$\032\030\207\f%6\vai(\003H\300\030x\001\200\001\027"
+}
+
+Decoded Payload:
+{
+latitude_i: 407872306
+longitude_i: 438579996
+altitude: 1543
+time: 1767967542
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 1
+ground_track: 23
+
+
+}
+
+1/9/26 6:14:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961398
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r9\232O\030\025D\017$\032\030\207\f%\025\vai(\003H\300\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407870009
+longitude_i: 438570820
+altitude: 1543
+time: 1767967509
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961397
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\275\223O\030\025\324\373#\032\030\207\f%\364\nai(\003H\276\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407868349
+longitude_i: 438565844
+altitude: 1543
+time: 1767967476
+location_source: LOC_EXTERNAL
+altitude_hae: 1567
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961396
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rF\223O\030\025n\367#\032\030\206\f%\324\nai(\003H\276\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407868230
+longitude_i: 438564718
+altitude: 1542
+time: 1767967444
+location_source: LOC_EXTERNAL
+altitude_hae: 1567
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961395
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\215\217O\030\025\322\357#\032\030\206\f%\265\nai(\003H\276\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407867277
+longitude_i: 438562770
+altitude: 1542
+time: 1767967413
+location_source: LOC_EXTERNAL
+altitude_hae: 1567
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961394
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r8\216O\030\025 \341#\032\030\206\f%\225\nai(\003H\276\030x\000\200\001\342\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407866936
+longitude_i: 438559008
+altitude: 1542
+time: 1767967381
+location_source: LOC_EXTERNAL
+altitude_hae: 1567
+ground_speed: 0
+ground_track: 354
+
+
+}
+
+1/9/26 6:14:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961393
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rc\217O\030\025\227\336#\032\030\206\f%o\nai(\003H\276\030x\000\200\001\260\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407867235
+longitude_i: 438558359
+altitude: 1542
+time: 1767967343
+location_source: LOC_EXTERNAL
+altitude_hae: 1567
+ground_speed: 0
+ground_track: 304
+
+
+}
+
+1/9/26 6:14:57 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961392
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\225\217O\030\025\025\350#\032\030\206\f%E\nai(\003H\276\030x\001\200\001\266\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407867285
+longitude_i: 438560789
+altitude: 1542
+time: 1767967301
+location_source: LOC_EXTERNAL
+altitude_hae: 1567
+ground_speed: 1
+ground_track: 182
+
+
+}
+
+1/9/26 6:14:56 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961391
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\261\223O\030\025\344\351#\032\030\206\f%(\nai(\003H\276\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407868337
+longitude_i: 438561252
+altitude: 1542
+time: 1767967272
+location_source: LOC_EXTERNAL
+altitude_hae: 1567
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:56 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961390
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r&\240O\030\025\037\342#\032\030\207\f%\v\nai(\003H\300\030x\001\200\001\253\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407871526
+longitude_i: 438559263
+altitude: 1543
+time: 1767967243
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 1
+ground_track: 171
+
+
+}
+
+1/9/26 6:14:56 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961389
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r9\260O\030\025g\342#\032\030\207\f%\353\tai(\003H\300\030x\001\200\001\252\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407875641
+longitude_i: 438559335
+altitude: 1543
+time: 1767967211
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 1
+ground_track: 170
+
+
+}
+
+1/9/26 6:14:56 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961388
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\301O\030\025\345\340#\032\030\210\f%\316\tai(\003H\300\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407879936
+longitude_i: 438558949
+altitude: 1544
+time: 1767967182
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:56 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961387
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r@\315O\030\025\221\342#\032\030\210\f%\260\tai(\003H\300\030x\001\200\001\307\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407883072
+longitude_i: 438559377
+altitude: 1544
+time: 1767967152
+location_source: LOC_EXTERNAL
+altitude_hae: 1568
+ground_speed: 1
+ground_track: 199
+
+
+}
+
+1/9/26 6:14:56 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961386
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rY\334O\030\025\251\353#\032\030\210\f%\222\tai(\003H\302\030x\001\200\001\321\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407886937
+longitude_i: 438561705
+altitude: 1544
+time: 1767967122
+location_source: LOC_EXTERNAL
+altitude_hae: 1569
+ground_speed: 1
+ground_track: 209
+
+
+}
+
+1/9/26 6:14:55 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961385
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\026\350O\030\025\201\345#\032\030\210\f%s\tai(\003H\302\030x\002\200\001l"
+}
+
+Decoded Payload:
+{
+latitude_i: 407889942
+longitude_i: 438560129
+altitude: 1544
+time: 1767967091
+location_source: LOC_EXTERNAL
+altitude_hae: 1569
+ground_speed: 2
+ground_track: 108
+
+
+}
+
+1/9/26 6:14:55 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961384
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rl\356O\030\0257\315#\032\030\210\f%U\tai(\003H\302\030x\001\200\001p"
+}
+
+Decoded Payload:
+{
+latitude_i: 407891564
+longitude_i: 438553911
+altitude: 1544
+time: 1767967061
+location_source: LOC_EXTERNAL
+altitude_hae: 1569
+ground_speed: 1
+ground_track: 112
+
+
+}
+
+1/9/26 6:14:55 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961383
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\272\371O\030\025\205\315#\032\030\210\f%5\tai(\003H\302\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407894458
+longitude_i: 438553989
+altitude: 1544
+time: 1767967029
+location_source: LOC_EXTERNAL
+altitude_hae: 1569
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:55 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961382
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\340\375O\030\025X\246#\032\030\211\f%\025\tai(\003H\302\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407895520
+longitude_i: 438543960
+altitude: 1545
+time: 1767966997
+location_source: LOC_EXTERNAL
+altitude_hae: 1569
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:55 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961381
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\232\003P\030\025A\212#\032\030\211\f%\366\bai(\003H\304\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407896986
+longitude_i: 438536769
+altitude: 1545
+time: 1767966966
+location_source: LOC_EXTERNAL
+altitude_hae: 1570
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:55 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961380
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\240\372O\030\025g|#\032\030\215\f%\326\bai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407894688
+longitude_i: 438533223
+altitude: 1549
+time: 1767966934
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:55 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961379
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\300\fP\030\025U}#\032\030\211\f%\266\bai(\003H\304\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407899328
+longitude_i: 438533461
+altitude: 1545
+time: 1767966902
+location_source: LOC_EXTERNAL
+altitude_hae: 1570
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961378
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\303\026P\030\025\365p#\032\030\212\f%\227\bai(\003H\304\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407901891
+longitude_i: 438530293
+altitude: 1546
+time: 1767966871
+location_source: LOC_EXTERNAL
+altitude_hae: 1570
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961377
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\346\033P\030\025\\^#\032\030\212\f%w\bai(\003H\304\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407903206
+longitude_i: 438525532
+altitude: 1546
+time: 1767966839
+location_source: LOC_EXTERNAL
+altitude_hae: 1570
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961376
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\215&P\030\025\261J#\032\030\212\f%W\bai(\003H\304\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407905933
+longitude_i: 438520497
+altitude: 1546
+time: 1767966807
+location_source: LOC_EXTERNAL
+altitude_hae: 1570
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961375
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\327*P\030\025l1#\032\030\212\f%7\bai(\003H\306\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407907031
+longitude_i: 438514028
+altitude: 1546
+time: 1767966775
+location_source: LOC_EXTERNAL
+altitude_hae: 1571
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961374
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\0022P\030\025\004##\032\030\213\f%\v\bai(\003H\310\030x\001\200\001s"
+}
+
+Decoded Payload:
+{
+latitude_i: 407908866
+longitude_i: 438510340
+altitude: 1547
+time: 1767966731
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 115
+
+
+}
+
+1/9/26 6:14:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961373
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\re8P\030\025\324\020#\032\030\213\f%\354\aai(\003H\310\030x\001\200\001w"
+}
+
+Decoded Payload:
+{
+latitude_i: 407910501
+longitude_i: 438505684
+altitude: 1547
+time: 1767966700
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 119
+
+
+}
+
+1/9/26 6:14:54 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961372
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\234>P\030\025\277\377\"\032\030\213\f%\317\aai(\003H\310\030x\001\200\001v"
+}
+
+Decoded Payload:
+{
+latitude_i: 407912092
+longitude_i: 438501311
+altitude: 1547
+time: 1767966671
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 118
+
+
+}
+
+1/9/26 6:14:53 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961371
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rqFP\030\025\017\353\"\032\030\213\f%\260\aai(\003H\310\030x\001\200\001g"
+}
+
+Decoded Payload:
+{
+latitude_i: 407914097
+longitude_i: 438496015
+altitude: 1547
+time: 1767966640
+location_source: LOC_EXTERNAL
+altitude_hae: 1572
+ground_speed: 1
+ground_track: 103
+
+
+}
+
+1/9/26 6:14:53 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961370
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\317KP\030\025\323\332\"\032\030\213\f%\223\aai(\003H\306\030x\001\200\001w"
+}
+
+Decoded Payload:
+{
+latitude_i: 407915471
+longitude_i: 438491859
+altitude: 1547
+time: 1767966611
+location_source: LOC_EXTERNAL
+altitude_hae: 1571
+ground_speed: 1
+ground_track: 119
+
+
+}
+
+1/9/26 6:14:53 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961369
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\022ZP\030\025\376\312\"\032\030\212\f%u\aai(\003H\306\030x\000\200\001\312\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407919122
+longitude_i: 438487806
+altitude: 1546
+time: 1767966581
+location_source: LOC_EXTERNAL
+altitude_hae: 1571
+ground_speed: 0
+ground_track: 202
+
+
+}
+
+1/9/26 6:14:53 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961368
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\004oP\030\025\r\332\"\032\030\214\f%V\aai(\003H\312\030x\001\200\001\251\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407924484
+longitude_i: 438491661
+altitude: 1548
+time: 1767966550
+location_source: LOC_EXTERNAL
+altitude_hae: 1573
+ground_speed: 1
+ground_track: 169
+
+
+}
+
+1/9/26 6:14:53 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961367
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\243\213P\030\025\250\325\"\032\030\214\f%6\aai(\003H\312\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407931811
+longitude_i: 438490536
+altitude: 1548
+time: 1767966518
+location_source: LOC_EXTERNAL
+altitude_hae: 1573
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:53 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961366
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\030\234P\030\025l\330\"\032\030\214\f%\027\aai(\003H\312\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407936024
+longitude_i: 438491244
+altitude: 1548
+time: 1767966487
+location_source: LOC_EXTERNAL
+altitude_hae: 1573
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:53 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961365
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\263\237P\030\025\212\330\"\032\030\215\f%\367\006ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407936947
+longitude_i: 438491274
+altitude: 1549
+time: 1767966455
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961364
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\244\267P\030\0256\320\"\032\030\215\f%\326\006ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407943076
+longitude_i: 438489142
+altitude: 1549
+time: 1767966422
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961363
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\222\312P\030\025[\322\"\032\030\215\f%\266\006ai(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407947922
+longitude_i: 438489691
+altitude: 1549
+time: 1767966390
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961362
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\274\316P\030\025|\322\"\032\030\215\f%\222\006ai(\003H\314\030x\001\200\001\265\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407948988
+longitude_i: 438489724
+altitude: 1549
+time: 1767966354
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 1
+ground_track: 181
+
+
+}
+
+1/9/26 6:14:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961361
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r@\341P\030\025\377\325\"\032\030\217\f%s\006ai(\003H\320\030x\001\200\001\273\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407953728
+longitude_i: 438490623
+altitude: 1551
+time: 1767966323
+location_source: LOC_EXTERNAL
+altitude_hae: 1576
+ground_speed: 1
+ground_track: 187
+
+
+}
+
+1/9/26 6:14:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961360
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\372\361P\030\025\325\327\"\032\030\221\f%V\006ai(\003H\322\030x\001\200\001\243\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407958010
+longitude_i: 438491093
+altitude: 1553
+time: 1767966294
+location_source: LOC_EXTERNAL
+altitude_hae: 1577
+ground_speed: 1
+ground_track: 163
+
+
+}
+
+1/9/26 6:14:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961359
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\325\001Q\030\025]\322\"\032\030\220\f%7\006ai(\003H\322\030x\001\200\001`"
+}
+
+Decoded Payload:
+{
+latitude_i: 407962069
+longitude_i: 438489693
+altitude: 1552
+time: 1767966263
+location_source: LOC_EXTERNAL
+altitude_hae: 1577
+ground_speed: 1
+ground_track: 96
+
+
+}
+
+1/9/26 6:14:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961358
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\002Q\030\025\327\243\"\032\030\220\f%\030\006ai(\003H\322\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407962287
+longitude_i: 438477783
+altitude: 1552
+time: 1767966232
+location_source: LOC_EXTERNAL
+altitude_hae: 1577
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:52 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961357
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\030\006Q\030\025)\211\"\032\030\221\f%\371\005ai(\003H\322\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407963160
+longitude_i: 438470953
+altitude: 1553
+time: 1767966201
+location_source: LOC_EXTERNAL
+altitude_hae: 1577
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:51 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961356
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\033\006Q\030\025\037\211\"\032\030\220\f%\335\005ai(\003H\322\030x\000\200\001g"
+}
+
+Decoded Payload:
+{
+latitude_i: 407963163
+longitude_i: 438470943
+altitude: 1552
+time: 1767966173
+location_source: LOC_EXTERNAL
+altitude_hae: 1577
+ground_speed: 0
+ground_track: 103
+
+
+}
+
+1/9/26 6:14:51 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961355
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\216\016Q\030\025\220{\"\032\030\220\f%\300\005ai(\003H\322\030x\001\200\001K"
+}
+
+Decoded Payload:
+{
+latitude_i: 407965326
+longitude_i: 438467472
+altitude: 1552
+time: 1767966144
+location_source: LOC_EXTERNAL
+altitude_hae: 1577
+ground_speed: 1
+ground_track: 75
+
+
+}
+
+1/9/26 6:14:51 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961354
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r-\016Q\030\025\347c\"\032\030\220\f%\242\005ai(\003H\322\030x\001\200\001Y"
+}
+
+Decoded Payload:
+{
+latitude_i: 407965229
+longitude_i: 438461415
+altitude: 1552
+time: 1767966114
+location_source: LOC_EXTERNAL
+altitude_hae: 1577
+ground_speed: 1
+ground_track: 89
+
+
+}
+
+1/9/26 6:14:51 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961353
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\304\016Q\030\0250Q\"\032\030\220\f%\203\005ai(\003H\320\030x\000\200\001?"
+}
+
+Decoded Payload:
+{
+latitude_i: 407965380
+longitude_i: 438456624
+altitude: 1552
+time: 1767966083
+location_source: LOC_EXTERNAL
+altitude_hae: 1576
+ground_speed: 0
+ground_track: 63
+
+
+}
+
+1/9/26 6:14:51 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961352
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\031\023Q\030\025\0368\"\032\030\220\f%f\005ai(\003H\320\030x\001\200\001]"
+}
+
+Decoded Payload:
+{
+latitude_i: 407966489
+longitude_i: 438450206
+altitude: 1552
+time: 1767966054
+location_source: LOC_EXTERNAL
+altitude_hae: 1576
+ground_speed: 1
+ground_track: 93
+
+
+}
+
+1/9/26 6:14:51 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961351
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\322\032Q\030\025\317\'\"\032\030\220\f%I\005ai(\003H\322\030x\001\200\001\273\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407968466
+longitude_i: 438446031
+altitude: 1552
+time: 1767966025
+location_source: LOC_EXTERNAL
+altitude_hae: 1577
+ground_speed: 1
+ground_track: 187
+
+
+}
+
+1/9/26 6:14:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961350
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r61Q\030\025Z4\"\032\030\221\f%*\005ai(\003H\324\030x\001\200\001\270\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407974198
+longitude_i: 438449242
+altitude: 1553
+time: 1767965994
+location_source: LOC_EXTERNAL
+altitude_hae: 1578
+ground_speed: 1
+ground_track: 184
+
+
+}
+
+1/9/26 6:14:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961349
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rpHQ\030\025c:\"\032\030\222\f%\f\005ai(\003H\326\030x\001\200\001\246\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407980144
+longitude_i: 438450787
+altitude: 1554
+time: 1767965964
+location_source: LOC_EXTERNAL
+altitude_hae: 1579
+ground_speed: 1
+ground_track: 166
+
+
+}
+
+1/9/26 6:14:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961348
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r#LQ\030\025\2219\"\032\030\222\f%\357\004ai(\003H\326\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407981091
+longitude_i: 438450577
+altitude: 1554
+time: 1767965935
+location_source: LOC_EXTERNAL
+altitude_hae: 1579
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961347
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r-ZQ\030\025a/\"\032\030\223\f%\320\004ai(\003H\326\030x\001\200\001n"
+}
+
+Decoded Payload:
+{
+latitude_i: 407984685
+longitude_i: 438447969
+altitude: 1555
+time: 1767965904
+location_source: LOC_EXTERNAL
+altitude_hae: 1579
+ground_speed: 1
+ground_track: 110
+
+
+}
+
+1/9/26 6:14:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961346
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rq^Q\030\025v\034\"\032\030\223\f%\262\004ai(\003H\326\030x\001\200\001b"
+}
+
+Decoded Payload:
+{
+latitude_i: 407985777
+longitude_i: 438443126
+altitude: 1555
+time: 1767965874
+location_source: LOC_EXTERNAL
+altitude_hae: 1579
+ground_speed: 1
+ground_track: 98
+
+
+}
+
+1/9/26 6:14:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961345
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\"]Q\030\025l\004\"\032\030\223\f%\224\004ai(\003H\326\030x\001\200\001Z"
+}
+
+Decoded Payload:
+{
+latitude_i: 407985442
+longitude_i: 438436972
+altitude: 1555
+time: 1767965844
+location_source: LOC_EXTERNAL
+altitude_hae: 1579
+ground_speed: 1
+ground_track: 90
+
+
+}
+
+1/9/26 6:14:50 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961344
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\bfQ\030\025\265\367!\032\030\223\f%u\004ai(\003H\330\030x\001\200\001\232\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407987720
+longitude_i: 438433717
+altitude: 1555
+time: 1767965813
+location_source: LOC_EXTERNAL
+altitude_hae: 1580
+ground_speed: 1
+ground_track: 154
+
+
+}
+
+1/9/26 6:14:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961343
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rlfQ\030\025\350\346!\032\030\223\f%W\004ai(\003H\330\030x\001\200\001d"
+}
+
+Decoded Payload:
+{
+latitude_i: 407987820
+longitude_i: 438429416
+altitude: 1555
+time: 1767965783
+location_source: LOC_EXTERNAL
+altitude_hae: 1580
+ground_speed: 1
+ground_track: 100
+
+
+}
+
+1/9/26 6:14:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961342
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\343iQ\030\025\360\313!\032\030\223\f%9\004ai(\003H\330\030x\001\200\001Z"
+}
+
+Decoded Payload:
+{
+latitude_i: 407988707
+longitude_i: 438422512
+altitude: 1555
+time: 1767965753
+location_source: LOC_EXTERNAL
+altitude_hae: 1580
+ground_speed: 1
+ground_track: 90
+
+
+}
+
+1/9/26 6:14:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961341
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rAkQ\030\025\277\267!\032\030\223\f%\032\004ai(\003H\330\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407989057
+longitude_i: 438417343
+altitude: 1555
+time: 1767965722
+location_source: LOC_EXTERNAL
+altitude_hae: 1580
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961340
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\250mQ\030\025k\244!\032\030\223\f%\375\003ai(\003H\330\030x\001\200\001N"
+}
+
+Decoded Payload:
+{
+latitude_i: 407989672
+longitude_i: 438412395
+altitude: 1555
+time: 1767965693
+location_source: LOC_EXTERNAL
+altitude_hae: 1580
+ground_speed: 1
+ground_track: 78
+
+
+}
+
+1/9/26 6:14:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961339
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rSiQ\030\025&\220!\032\030\223\f%\337\003ai(\003H\330\030x\000\200\001o"
+}
+
+Decoded Payload:
+{
+latitude_i: 407988563
+longitude_i: 438407206
+altitude: 1555
+time: 1767965663
+location_source: LOC_EXTERNAL
+altitude_hae: 1580
+ground_speed: 0
+ground_track: 111
+
+
+}
+
+1/9/26 6:14:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961338
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\fqQ\030\025Sz!\032\030\223\f%\302\003ai(\003H\330\030x\002\200\001\272\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407990540
+longitude_i: 438401619
+altitude: 1555
+time: 1767965634
+location_source: LOC_EXTERNAL
+altitude_hae: 1580
+ground_speed: 2
+ground_track: 186
+
+
+}
+
+1/9/26 6:14:49 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961337
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r/\201Q\030\025\243v!\032\030\225\f%\244\003ai(\003H\332\030x\001\200\001\302\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407994671
+longitude_i: 438400675
+altitude: 1557
+time: 1767965604
+location_source: LOC_EXTERNAL
+altitude_hae: 1581
+ground_speed: 1
+ground_track: 194
+
+
+}
+
+1/9/26 6:14:48 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961336
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r.\221Q\030\0250x!\032\030\225\f%\206\003ai(\003H\334\030x\001\200\001\305\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 407998766
+longitude_i: 438401072
+altitude: 1557
+time: 1767965574
+location_source: LOC_EXTERNAL
+altitude_hae: 1582
+ground_speed: 1
+ground_track: 197
+
+
+}
+
+1/9/26 6:14:48 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961335
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\006\243Q\030\025\223\201!\032\030\226\f%i\003ai(\003H\336\030x\000\200\001\362\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 408003334
+longitude_i: 438403475
+altitude: 1558
+time: 1767965545
+location_source: LOC_EXTERNAL
+altitude_hae: 1583
+ground_speed: 0
+ground_track: 242
+
+
+}
+
+1/9/26 6:14:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3596751484
+rx_time: 1767968086
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rV\rai2\026\b\321P\0356\027\222= \r8\001@\001`\230\313\vh\200\243\004"
+}
+
+Decoded Payload:
+{
+time: 1767968086
+local_stats {
+  uptime_seconds: 10321
+  air_util_tx: 0.071333334
+  num_packets_tx: 13
+  num_online_nodes: 1
+  num_total_nodes: 1
+  heap_total_bytes: 189848
+  heap_free_bytes: 70016
+}
+
+
+}
+
+1/9/26 6:14:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2243191419
+rx_time: 1767968086
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\rV\rai\022\024\be\025\000\000\000\000\035\000\000\000\000%6\027\222=(\321P"
+}
+
+Decoded Payload:
+{
+time: 1767968086
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.071333334
+  uptime_seconds: 10321
+}
+
+
+}
+
+1/9/26 6:14:48 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961334
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rl\263Q\030\025\214\200!\032\030\226\f%J\003ai(\003H\336\030x\001\200\001\313\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 408007532
+longitude_i: 438403212
+altitude: 1558
+time: 1767965514
+location_source: LOC_EXTERNAL
+altitude_hae: 1583
+ground_speed: 1
+ground_track: 203
+
+
+}
+
+1/9/26 6:14:48 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961333
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\332\306Q\030\025K\215!\032\030\231\f%,\003ai(\003H\344\030x\001\200\001\257\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 408012506
+longitude_i: 438406475
+altitude: 1561
+time: 1767965484
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 1
+ground_track: 175
+
+
+}
+
+1/9/26 6:14:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961332
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\332\323Q\030\025\345\201!\032\030\227\f%\016\003ai(\003H\340\030x\000\200\001\212\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 408015834
+longitude_i: 438403557
+altitude: 1559
+time: 1767965454
+location_source: LOC_EXTERNAL
+altitude_hae: 1584
+ground_speed: 0
+ground_track: 138
+
+
+}
+
+1/9/26 6:14:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961331
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r]\341Q\030\025F\201!\032\030\231\f%\361\002ai(\003H\342\030x\001\200\001\267\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 408019293
+longitude_i: 438403398
+altitude: 1561
+time: 1767965425
+location_source: LOC_EXTERNAL
+altitude_hae: 1585
+ground_speed: 1
+ground_track: 183
+
+
+}
+
+1/9/26 6:14:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961330
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\325\370Q\030\025V\205!\032\030\231\f%\321\002ai(\003H\342\030x\001\200\001\303\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 408025301
+longitude_i: 438404438
+altitude: 1561
+time: 1767965393
+location_source: LOC_EXTERNAL
+altitude_hae: 1585
+ground_speed: 1
+ground_track: 195
+
+
+}
+
+1/9/26 6:14:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961329
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\226\001R\030\025\317\213!\032\030\231\f%\264\002ai(\003H\342\030x\001\200\001\270\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 408027542
+longitude_i: 438406095
+altitude: 1561
+time: 1767965364
+location_source: LOC_EXTERNAL
+altitude_hae: 1585
+ground_speed: 1
+ground_track: 184
+
+
+}
+
+1/9/26 6:14:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961328
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\246\030R\030\025\257\220!\032\030\231\f%\226\002ai(\003H\344\030x\000\200\001\312\001"
+}
+
+Decoded Payload:
+{
+latitude_i: 408033446
+longitude_i: 438407343
+altitude: 1561
+time: 1767965334
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 202
+
+
+}
+
+1/9/26 6:14:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961327
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\242\035R\030\025>\232!\032\030\232\f%y\002ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034722
+longitude_i: 438409790
+altitude: 1562
+time: 1767965305
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:47 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961326
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\262\035R\030\025j\232!\032\030\232\f%Z\002ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034738
+longitude_i: 438409834
+altitude: 1562
+time: 1767965274
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961325
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rK\036R\030\025E\220!\032\030\232\f%<\002ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034891
+longitude_i: 438407237
+altitude: 1562
+time: 1767965244
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961324
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\217\036R\030\025:\220!\032\030\232\f%\035\002ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034959
+longitude_i: 438407226
+altitude: 1562
+time: 1767965213
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961323
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\217\036R\030\025:\220!\032\030\232\f%\376\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034959
+longitude_i: 438407226
+altitude: 1562
+time: 1767965182
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961322
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rK\036R\030\025E\220!\032\030\232\f%\340\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034891
+longitude_i: 438407237
+altitude: 1562
+time: 1767965152
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961321
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\216\036R\030\025*\220!\032\030\232\f%\300\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034958
+longitude_i: 438407210
+altitude: 1562
+time: 1767965120
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961320
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\331\035R\030\025g\232!\032\030\232\f%\243\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034777
+longitude_i: 438409831
+altitude: 1562
+time: 1767965091
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961319
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\325\035R\030\025p\232!\032\030\232\f%\207\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034773
+longitude_i: 438409840
+altitude: 1562
+time: 1767965063
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:45 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961318
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\335\035R\030\025v\232!\032\030\232\f%j\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034781
+longitude_i: 438409846
+altitude: 1562
+time: 1767965034
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:45 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961317
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\346\035R\030\025t\232!\032\030\232\f%M\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034790
+longitude_i: 438409844
+altitude: 1562
+time: 1767965005
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:45 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961316
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\350\035R\030\025e\232!\032\030\232\f%.\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034792
+longitude_i: 438409829
+altitude: 1562
+time: 1767964974
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:45 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961315
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\350\035R\030\025j\232!\032\030\232\f%\017\001ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034792
+longitude_i: 438409834
+altitude: 1562
+time: 1767964943
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:45 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961314
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\351\035R\030\025j\232!\032\030\232\f%\362\000ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034793
+longitude_i: 438409834
+altitude: 1562
+time: 1767964914
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:45 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961313
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\353\035R\030\025j\232!\032\030\232\f%\324\000ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034795
+longitude_i: 438409834
+altitude: 1562
+time: 1767964884
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:44 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961312
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\353\035R\030\025i\232!\032\030\232\f%\267\000ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034795
+longitude_i: 438409833
+altitude: 1562
+time: 1767964855
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:44 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961311
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\352\035R\030\025m\232!\032\030\227\f%\230\000ai(\003H\336\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034794
+longitude_i: 438409837
+altitude: 1559
+time: 1767964824
+location_source: LOC_EXTERNAL
+altitude_hae: 1583
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:44 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961310
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\353\035R\030\025m\232!\032\030\227\f%}\000ai(\003H\336\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034795
+longitude_i: 438409837
+altitude: 1559
+time: 1767964797
+location_source: LOC_EXTERNAL
+altitude_hae: 1583
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:44 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961309
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\340\035R\030\025f\232!\032\030\227\f%^\000ai(\003H\336\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034784
+longitude_i: 438409830
+altitude: 1559
+time: 1767964766
+location_source: LOC_EXTERNAL
+altitude_hae: 1583
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:44 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961308
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\316\035R\030\025Q\232!\032\030\227\f%=\000ai(\003H\340\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034766
+longitude_i: 438409809
+altitude: 1559
+time: 1767964733
+location_source: LOC_EXTERNAL
+altitude_hae: 1584
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:44 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961307
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\305\035R\030\025O\232!\032\030\232\f%\037\000ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034757
+longitude_i: 438409807
+altitude: 1562
+time: 1767964703
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:44 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961306
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\305\035R\030\025O\232!\032\030\232\f%\001\000ai(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034757
+longitude_i: 438409807
+altitude: 1562
+time: 1767964673
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961305
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\ro\251R\030\025\242\330!\032\030\232\f%\340\377`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408070511
+longitude_i: 438425762
+altitude: 1562
+time: 1767964640
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961304
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\275\035R\030\025G\232!\032\030\232\f%\277\377`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034749
+longitude_i: 438409799
+altitude: 1562
+time: 1767964607
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961303
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\300\035R\030\025B\232!\032\030\232\f%\236\377`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034752
+longitude_i: 438409794
+altitude: 1562
+time: 1767964574
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961302
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\300\035R\030\0259\232!\032\030\232\f%}\377`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034752
+longitude_i: 438409785
+altitude: 1562
+time: 1767964541
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961301
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\303\035R\030\025,\232!\032\030\232\f%\\\377`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034755
+longitude_i: 438409772
+altitude: 1562
+time: 1767964508
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961300
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\305\035R\030\025)\232!\032\030\232\f%;\377`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034757
+longitude_i: 438409769
+altitude: 1562
+time: 1767964475
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961299
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\305\035R\030\025\026\232!\032\030\232\f%\031\377`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034757
+longitude_i: 438409750
+altitude: 1562
+time: 1767964441
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961298
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\306\035R\030\025\006\232!\032\030\232\f%\367\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034758
+longitude_i: 438409734
+altitude: 1562
+time: 1767964407
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961297
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\304\035R\030\025\000\232!\032\030\232\f%\332\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034756
+longitude_i: 438409728
+altitude: 1562
+time: 1767964378
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961296
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\037\376Q\030\025\2247\"\032\030\232\f%\271\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408026655
+longitude_i: 438450068
+altitude: 1562
+time: 1767964345
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961295
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\304\035R\030\025\375\231!\032\030\232\f%\235\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034756
+longitude_i: 438409725
+altitude: 1562
+time: 1767964317
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961294
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\310\035R\030\025\377\231!\032\030\232\f%\177\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034760
+longitude_i: 438409727
+altitude: 1562
+time: 1767964287
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961293
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\310\035R\030\025\375\231!\032\030\232\f%_\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034760
+longitude_i: 438409725
+altitude: 1562
+time: 1767964255
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:42 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961292
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\307\035R\030\025\375\231!\032\030\232\f%A\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034759
+longitude_i: 438409725
+altitude: 1562
+time: 1767964225
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:41 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961291
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\305\035R\030\025\357\231!\032\030\232\f%#\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034757
+longitude_i: 438409711
+altitude: 1562
+time: 1767964195
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:41 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961290
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\305\035R\030\025\346\231!\032\030\232\f%\004\376`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034757
+longitude_i: 438409702
+altitude: 1562
+time: 1767964164
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:41 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961289
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\303\035R\030\025\334\231!\032\030\232\f%\346\375`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034755
+longitude_i: 438409692
+altitude: 1562
+time: 1767964134
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:41 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961288
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\305\035R\030\025\325\231!\032\030\232\f%\312\375`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034757
+longitude_i: 438409685
+altitude: 1562
+time: 1767964106
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:41 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961287
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\310\035R\030\025\317\231!\032\030\232\f%\254\375`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034760
+longitude_i: 438409679
+altitude: 1562
+time: 1767964076
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:41 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961286
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\313\035R\030\025\311\231!\032\030\232\f%\215\375`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034763
+longitude_i: 438409673
+altitude: 1562
+time: 1767964045
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:41 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961285
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\323\035R\030\025\303\231!\032\030\232\f%o\375`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034771
+longitude_i: 438409667
+altitude: 1562
+time: 1767964015
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961284
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\330\035R\030\025\266\231!\032\030\232\f%R\375`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034776
+longitude_i: 438409654
+altitude: 1562
+time: 1767963986
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961283
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\316\035R\030\025\231\231!\032\030\232\f%2\375`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034766
+longitude_i: 438409625
+altitude: 1562
+time: 1767963954
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961282
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\321\035R\030\025\230\231!\032\030\232\f%\025\375`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034769
+longitude_i: 438409624
+altitude: 1562
+time: 1767963925
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961281
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\327\035R\030\025\226\231!\032\030\232\f%\370\374`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034775
+longitude_i: 438409622
+altitude: 1562
+time: 1767963896
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961280
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\037\376Q\030\025\2247\"\032\030\232\f%\330\374`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408026655
+longitude_i: 438450068
+altitude: 1562
+time: 1767963864
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961279
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\037\376Q\030\025\2247\"\032\030\232\f%\270\374`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408026655
+longitude_i: 438450068
+altitude: 1562
+time: 1767963832
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961278
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\271\374Q\030\025C\320!\032\030\232\f%\230\374`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408026297
+longitude_i: 438423619
+altitude: 1562
+time: 1767963800
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:40 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961277
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\327\035R\030\025\204\231!\032\030\232\f%d\374`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034775
+longitude_i: 438409604
+altitude: 1562
+time: 1767963748
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:39 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961276
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\322\035R\030\025|\231!\032\030\232\f%C\374`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034770
+longitude_i: 438409596
+altitude: 1562
+time: 1767963715
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:39 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961275
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\330\035R\030\025z\231!\032\030\232\f%\'\374`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034776
+longitude_i: 438409594
+altitude: 1562
+time: 1767963687
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:39 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961274
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\332\035R\030\025z\231!\032\030\232\f%\t\374`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034778
+longitude_i: 438409594
+altitude: 1562
+time: 1767963657
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:39 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961273
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\336\035R\030\025\200\231!\032\030\232\f%\351\373`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034782
+longitude_i: 438409600
+altitude: 1562
+time: 1767963625
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:39 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961272
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\333\035R\030\025}\231!\032\030\232\f%\312\373`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034779
+longitude_i: 438409597
+altitude: 1562
+time: 1767963594
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:39 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961271
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\332\035R\030\025y\231!\032\030\232\f%\255\373`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034778
+longitude_i: 438409593
+altitude: 1562
+time: 1767963565
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:39 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961270
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\335\035R\030\025\177\231!\032\030\232\f%\217\373`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034781
+longitude_i: 438409599
+altitude: 1562
+time: 1767963535
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:38 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961269
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\341\035R\030\025}\231!\032\030\232\f%r\373`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034785
+longitude_i: 438409597
+altitude: 1562
+time: 1767963506
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:38 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961268
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\342\035R\030\025\177\231!\032\030\232\f%S\373`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034786
+longitude_i: 438409599
+altitude: 1562
+time: 1767963475
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:38 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961267
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\331\034R\030\025V\334!\032\030\232\f%2\373`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034521
+longitude_i: 438426710
+altitude: 1562
+time: 1767963442
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:38 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961266
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\004R\030\025SD\"\032\030\232\f%\023\373`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408028335
+longitude_i: 438453331
+altitude: 1562
+time: 1767963411
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:38 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961265
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rO\234R\030\025$\277!\032\030\232\f%\363\372`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408067151
+longitude_i: 438419236
+altitude: 1562
+time: 1767963379
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:38 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961264
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\034\032R\030\025f\221!\032\030\232\f%\320\372`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408033820
+longitude_i: 438407526
+altitude: 1562
+time: 1767963344
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:37 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961263
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\f\036R\030\025\247\231!\032\030\232\f%\244\372`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034828
+longitude_i: 438409639
+altitude: 1562
+time: 1767963300
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:37 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961262
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\001\036R\030\025\214\231!\032\030\232\f%\206\372`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034817
+longitude_i: 438409612
+altitude: 1562
+time: 1767963270
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:37 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961261
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\375\035R\030\025\200\231!\032\030\232\f%e\372`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034813
+longitude_i: 438409600
+altitude: 1562
+time: 1767963237
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:37 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961260
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\376\035R\030\025\202\231!\032\030\232\f%F\372`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034814
+longitude_i: 438409602
+altitude: 1562
+time: 1767963206
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:37 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961259
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\001\036R\030\025~\231!\032\030\232\f%(\372`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034817
+longitude_i: 438409598
+altitude: 1562
+time: 1767963176
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:37 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961258
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\370\035R\030\025n\231!\032\030\232\f%\t\372`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034808
+longitude_i: 438409582
+altitude: 1562
+time: 1767963145
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:36 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961257
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\372\035R\030\025t\231!\032\030\232\f%\353\371`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034810
+longitude_i: 438409588
+altitude: 1562
+time: 1767963115
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:36 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961256
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\362\035R\030\025s\231!\032\030\232\f%\314\371`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034802
+longitude_i: 438409587
+altitude: 1562
+time: 1767963084
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:36 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961255
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\351\035R\030\025k\231!\032\030\232\f%\256\371`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034793
+longitude_i: 438409579
+altitude: 1562
+time: 1767963054
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:36 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961254
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\353\035R\030\025a\231!\032\030\232\f%\221\371`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034795
+longitude_i: 438409569
+altitude: 1562
+time: 1767963025
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:36 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961253
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\335\035R\030\025M\231!\032\030\232\f%t\371`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034781
+longitude_i: 438409549
+altitude: 1562
+time: 1767962996
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:36 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961252
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\334\035R\030\025M\231!\032\030\232\f%T\371`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034780
+longitude_i: 438409549
+altitude: 1562
+time: 1767962964
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:36 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961251
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\361\035R\030\025X\231!\032\030\232\f%6\371`i(\003H\346\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034801
+longitude_i: 438409560
+altitude: 1562
+time: 1767962934
+location_source: LOC_EXTERNAL
+altitude_hae: 1587
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:35 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961250
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\367\035R\030\025M\231!\032\030\231\f%\030\371`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034807
+longitude_i: 438409549
+altitude: 1561
+time: 1767962904
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:35 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961249
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\004R\030\025SD\"\032\030\231\f%\367\370`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408028335
+longitude_i: 438453331
+altitude: 1561
+time: 1767962871
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:35 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961248
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rO\234R\030\025$\277!\032\030\231\f%\327\370`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408067151
+longitude_i: 438419236
+altitude: 1561
+time: 1767962839
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:35 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961247
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rO\234R\030\025$\277!\032\030\231\f%\266\370`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408067151
+longitude_i: 438419236
+altitude: 1561
+time: 1767962806
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:35 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961246
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\004R\030\025SD\"\032\030\231\f%\225\370`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408028335
+longitude_i: 438453331
+altitude: 1561
+time: 1767962773
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:35 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961245
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\004R\030\025SD\"\032\030\231\f%u\370`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408028335
+longitude_i: 438453331
+altitude: 1561
+time: 1767962741
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:35 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961244
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\001\036R\030\025\026\231!\032\030\231\f%J\370`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034817
+longitude_i: 438409494
+altitude: 1561
+time: 1767962698
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:34 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961243
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\a\036R\030\025\024\231!\032\030\231\f%\'\370`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034823
+longitude_i: 438409492
+altitude: 1561
+time: 1767962663
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:34 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961242
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\021\036R\030\025\b\231!\032\030\231\f%\n\370`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034833
+longitude_i: 438409480
+altitude: 1561
+time: 1767962634
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:34 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961241
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\017\036R\030\025\r\231!\032\030\231\f%\356\367`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034831
+longitude_i: 438409485
+altitude: 1561
+time: 1767962606
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:34 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961240
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\372\035R\030\025\031\231!\032\030\231\f%\317\367`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034810
+longitude_i: 438409497
+altitude: 1561
+time: 1767962575
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:34 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961239
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\364\035R\030\025\025\231!\032\030\231\f%\261\367`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034804
+longitude_i: 438409493
+altitude: 1561
+time: 1767962545
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:34 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961238
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rO\234R\030\025$\277!\032\030\231\f%\221\367`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408067151
+longitude_i: 438419236
+altitude: 1561
+time: 1767962513
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:34 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961237
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rO\234R\030\025$\277!\032\030\231\f%r\367`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408067151
+longitude_i: 438419236
+altitude: 1561
+time: 1767962482
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:33 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961236
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\004R\030\025SD\"\032\030\231\f%R\367`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408028335
+longitude_i: 438453331
+altitude: 1561
+time: 1767962450
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:33 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961235
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\004R\030\025SD\"\032\030\231\f%1\367`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408028335
+longitude_i: 438453331
+altitude: 1561
+time: 1767962417
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:33 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961234
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\004R\030\025SD\"\032\030\231\f%\020\367`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408028335
+longitude_i: 438453331
+altitude: 1561
+time: 1767962384
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:33 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961233
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\343\035R\030\025\235\230!\032\030\231\f%\346\366`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034787
+longitude_i: 438409373
+altitude: 1561
+time: 1767962342
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:33 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961232
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\345\035R\030\025\234\230!\032\030\231\f%\302\366`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034789
+longitude_i: 438409372
+altitude: 1561
+time: 1767962306
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:33 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961231
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\325\035R\030\025\221\230!\032\030\231\f%\243\366`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034773
+longitude_i: 438409361
+altitude: 1561
+time: 1767962275
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:32 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961230
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\340\035R\030\025l\230!\032\030\231\f%\205\366`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034784
+longitude_i: 438409324
+altitude: 1561
+time: 1767962245
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:32 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961229
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\341\035R\030\025r\230!\032\030\231\f%g\366`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034785
+longitude_i: 438409330
+altitude: 1561
+time: 1767962215
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:32 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961228
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\344\035R\030\025k\230!\032\030\231\f%H\366`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034788
+longitude_i: 438409323
+altitude: 1561
+time: 1767962184
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:32 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961227
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\353\035R\030\025x\230!\032\030\231\f%*\366`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034795
+longitude_i: 438409336
+altitude: 1561
+time: 1767962154
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:32 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961226
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\341\035R\030\025\207\230!\032\030\231\f%\f\366`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034785
+longitude_i: 438409351
+altitude: 1561
+time: 1767962124
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:32 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961225
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\257\004R\030\025SD\"\032\030\231\f%\354\365`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408028335
+longitude_i: 438453331
+altitude: 1561
+time: 1767962092
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:32 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961224
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r:\036R\030\025~\230!\032\030\231\f%\317\365`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034874
+longitude_i: 438409342
+altitude: 1561
+time: 1767962063
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:32 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961223
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rG\036R\030\025r\230!\032\030\231\f%\263\365`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034887
+longitude_i: 438409330
+altitude: 1561
+time: 1767962035
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961222
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rQ\036R\030\025u\230!\032\030\231\f%\224\365`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034897
+longitude_i: 438409333
+altitude: 1561
+time: 1767962004
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961221
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\226\036R\030\025G\230!\032\030\231\f%u\365`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034966
+longitude_i: 438409287
+altitude: 1561
+time: 1767961973
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961220
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\310\036R\030\025-\230!\032\030\231\f%W\365`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035016
+longitude_i: 438409261
+altitude: 1561
+time: 1767961943
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961219
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\303\036R\030\025)\230!\032\030\231\f%:\365`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035011
+longitude_i: 438409257
+altitude: 1561
+time: 1767961914
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961218
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\304\036R\030\025*\230!\032\030\231\f%\033\365`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035012
+longitude_i: 438409258
+altitude: 1561
+time: 1767961883
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961217
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\315\036R\030\0254\230!\032\030\231\f%\376\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035021
+longitude_i: 438409268
+altitude: 1561
+time: 1767961854
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:31 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961216
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\337\036R\030\0253\230!\032\030\231\f%\337\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035039
+longitude_i: 438409267
+altitude: 1561
+time: 1767961823
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:30 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961215
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\360\036R\030\025B\230!\032\030\231\f%\302\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035056
+longitude_i: 438409282
+altitude: 1561
+time: 1767961794
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:30 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961214
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r?\037R\030\025\017\230!\032\030\231\f%\243\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035135
+longitude_i: 438409231
+altitude: 1561
+time: 1767961763
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:30 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961213
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rL\037R\030\025!\230!\032\030\231\f%\206\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035148
+longitude_i: 438409249
+altitude: 1561
+time: 1767961734
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:30 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961212
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r^\037R\030\025\033\230!\032\030\231\f%h\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035166
+longitude_i: 438409243
+altitude: 1561
+time: 1767961704
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:30 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961211
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\254\037R\030\025\306\227!\032\030\231\f%I\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035244
+longitude_i: 438409158
+altitude: 1561
+time: 1767961673
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:30 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961210
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\re\202R\030\025\373\245!\032\030\231\f%*\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408060517
+longitude_i: 438412795
+altitude: 1561
+time: 1767961642
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:30 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961209
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\246\037R\030\025\200\227!\032\030\231\f%\f\364`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035238
+longitude_i: 438409088
+altitude: 1561
+time: 1767961612
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961208
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\217\036R\030\025:\220!\032\030\231\f%\355\363`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034959
+longitude_i: 438407226
+altitude: 1561
+time: 1767961581
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961207
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\ro\036R\030\025_\220!\032\030\231\f%\315\363`i(\003H\344\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034927
+longitude_i: 438407263
+altitude: 1561
+time: 1767961549
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961206
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r,\"R\030\025\f\211!\032\030\231\f%\240\363`i(\003H\344\030x\000\200\001\216\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 408035884
+longitude_i: 438405388
+altitude: 1561
+time: 1767961504
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 270
+
+
+}
+
+1/9/26 6:14:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961205
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r%\032R\030\025\300\230!\032\030\231\f%\203\363`i(\003H\344\030x\000\200\001\277\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 408033829
+longitude_i: 438409408
+altitude: 1561
+time: 1767961475
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 319
+
+
+}
+
+1/9/26 6:14:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961204
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r]\036R\030\025\252\223!\032\030\231\f%d\363`i(\003H\344\030x\000\200\001O"
+}
+
+Decoded Payload:
+{
+latitude_i: 408034909
+longitude_i: 438408106
+altitude: 1561
+time: 1767961444
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 79
+
+
+}
+
+1/9/26 6:14:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961203
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\034\032R\030\025\'\213!\032\030\231\f%E\363`i(\003H\344\030x\000\200\001\037"
+}
+
+Decoded Payload:
+{
+latitude_i: 408033820
+longitude_i: 438405927
+altitude: 1561
+time: 1767961413
+location_source: LOC_EXTERNAL
+altitude_hae: 1586
+ground_speed: 0
+ground_track: 31
+
+
+}
+
+1/9/26 6:14:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961202
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r`\nR\030\025\374\210!\032\030\231\f%(\363`i(\003H\342\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408029792
+longitude_i: 438405372
+altitude: 1561
+time: 1767961384
+location_source: LOC_EXTERNAL
+altitude_hae: 1585
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:29 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961201
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r%\376Q\030\025\260\206!\032\030\231\f%\t\363`i(\003H\342\030x\000\200\001\203\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 408026661
+longitude_i: 438404784
+altitude: 1561
+time: 1767961353
+location_source: LOC_EXTERNAL
+altitude_hae: 1585
+ground_speed: 0
+ground_track: 259
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961200
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\212\356Q\030\025\a\203!\032\030\231\f%\354\362`i(\003H\342\030x\001\200\001\337\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 408022666
+longitude_i: 438403847
+altitude: 1561
+time: 1767961324
+location_source: LOC_EXTERNAL
+altitude_hae: 1585
+ground_speed: 1
+ground_track: 351
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961199
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\246\337Q\030\025\226\201!\032\030\231\f%\316\362`i(\003H\342\030x\002\200\001\005"
+}
+
+Decoded Payload:
+{
+latitude_i: 408018854
+longitude_i: 438403478
+altitude: 1561
+time: 1767961294
+location_source: LOC_EXTERNAL
+altitude_hae: 1585
+ground_speed: 2
+ground_track: 5
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961198
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rP\326Q\030\025\376\177!\032\030\226\f%\257\362`i(\003H\336\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408016464
+longitude_i: 438403070
+altitude: 1558
+time: 1767961263
+location_source: LOC_EXTERNAL
+altitude_hae: 1583
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961197
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\231\311Q\030\0251\201!\032\030\226\f%\222\362`i(\003H\336\030x\001\200\001\n"
+}
+
+Decoded Payload:
+{
+latitude_i: 408013209
+longitude_i: 438403377
+altitude: 1558
+time: 1767961234
+location_source: LOC_EXTERNAL
+altitude_hae: 1583
+ground_speed: 1
+ground_track: 10
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 2291961196
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rd\266Q\030\025\206v!\032\030\226\f%r\362`i(\003H\336\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 408008292
+longitude_i: 438400646
+altitude: 1558
+time: 1767961202
+location_source: LOC_EXTERNAL
+altitude_hae: 1583
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2230133366
+rx_time: 1767964113
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%\321\375`i(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767964113
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 926799477
+rx_time: 1767963213
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%M\372`i(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767963213
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 2794888820
+rx_time: 1767962313
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%\311\366`i(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767962313
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 943347315
+rx_time: 1767961412
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%D\363`i(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767961412
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1009472114
+rx_time: 1767960512
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%\300\357`i(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767960512
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3163944561
+rx_time: 1767959612
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%<\354`i(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767959612
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1942789744
+rx_time: 1767958711
+hop_limit: 3
+priority: BACKGROUND
+hop_start: 3
+relay_node: 40 (!00000028)
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\000\000T\030\025\000\000$\032\030\215\f%\267\350`i(\003x\000\200\001\000\270\001\r"
+  bitfield: 1
+}
+
+Decoded Payload:
+{
+latitude_i: 408158208
+longitude_i: 438566912
+altitude: 1549
+time: 1767958711
+location_source: LOC_EXTERNAL
+ground_speed: 0
+ground_track: 0
+precision_bits: 13
+
+
+}
+
+1/9/26 6:14:28 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 887287407
+rx_time: 1767958546
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\022\350`i\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\215\006"
+}
+
+Decoded Payload:
+{
+time: 1767958546
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 781
+}
+
+
+}
+
+1/9/26 6:14:28 PM [NodeInfoComplete]
+69421
+
+1/9/26 6:14:27 PM [NodeInfo]
+num: 1421556776 (!54bb3c28)
+user {
+  id: "!54bb3c28"
+  long_name: "Meshtastic 3c28"
+  short_name: "3c28"
+  macaddr: "4\224T\273<("
+  hw_model: PRIVATE_HW
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  is_unmessagable: false
+}
+position {
+  latitude_i: 407923167
+  longitude_i: 438592179
+  altitude: 1549
+  time: 1767968065
+  location_source: LOC_EXTERNAL
+}
+last_heard: 1767968065
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 781
+}
+is_favorite: true
+
+
+1/9/26 6:14:25 PM [ConfigOnlyComplete]
+69420
+
+1/9/26 6:14:25 PM [FileInfo]
+file_name: "/prefs/nodes.proto"
+size_bytes: 246
+
+
+1/9/26 6:14:25 PM [FileInfo]
+file_name: "/prefs/module.proto"
+size_bytes: 110
+
+
+1/9/26 6:14:25 PM [FileInfo]
+file_name: "/prefs/device.proto"
+size_bytes: 99
+
+
+1/9/26 6:14:25 PM [FileInfo]
+file_name: "/prefs/config.proto"
+size_bytes: 187
+
+
+1/9/26 6:14:25 PM [FileInfo]
+file_name: "/prefs/channels.proto"
+size_bytes: 57
+
+
+1/9/26 6:14:25 PM [ModuleConfig PAXCOUNTER]
+paxcounter {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig DETECTION_SENSOR]
+detection_sensor {
+  minimum_broadcast_secs: 45
+  detection_trigger_type: LOGIC_HIGH
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig AMBIENT_LIGHTING]
+ambient_lighting {
+  current: 10
+  red: 187
+  green: 60
+  blue: 40
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig NEIGHBOR_INFO]
+neighbor_info {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig REMOTE_HARDWARE]
+remote_hardware {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig AUDIO]
+audio {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig CANNED_MESSAGE]
+canned_message {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig TELEMETRY]
+telemetry {
+  device_update_interval: 2147483647
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig RANGE_TEST]
+range_test {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig STORE_FORWARD]
+store_forward {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig EXTERNAL_NOTIFICATION]
+external_notification {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig SERIAL]
+serial {
+}
+
+
+1/9/26 6:14:25 PM [ModuleConfig MQTT]
+mqtt {
+  address: "mqtt.meshtastic.org"
+  username: "meshdev"
+  password: "large4cats"
+  encryption_enabled: true
+  root: "msh/EU_868"
+  map_reporting_enabled: true
+  map_report_settings {
+    publish_interval_secs: 3600
+    should_report_location: true
+  }
+}
+
+
+1/9/26 6:14:25 PM [Config DEVICE_UI]
+device_ui {
+}
+
+
+1/9/26 6:14:25 PM [Config SESSIONKEY]
+sessionkey {
+}
+
+
+1/9/26 6:14:25 PM [Config SECURITY]
+security {
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  private_key: "\340\262y\037\255\177\245U\372-\321\377\373\2342h\233\307*J\222\264+\263^\237S\317\003~\023u"
+  serial_enabled: true
+}
+
+
+1/9/26 6:14:25 PM [Config BLUETOOTH]
+bluetooth {
+  enabled: true
+  mode: FIXED_PIN
+  fixed_pin: 123456
+}
+
+
+1/9/26 6:14:24 PM [Config LORA]
+lora {
+  use_preset: true
+  bandwidth: 250
+  spread_factor: 11
+  coding_rate: 5
+  region: EU_868
+  hop_limit: 3
+  tx_enabled: true
+  tx_power: 27
+  override_duty_cycle: true
+  sx126x_rx_boosted_gain: true
+  config_ok_to_mqtt: true
+}
+
+
+1/9/26 6:14:24 PM [Config DISPLAY]
+display {
+  screen_on_secs: 600
+}
+
+
+1/9/26 6:14:24 PM [Config NETWORK]
+network {
+  ntp_server: "meshtastic.pool.ntp.org"
+}
+
+
+1/9/26 6:14:24 PM [Config POWER]
+power {
+  wait_bluetooth_secs: 60
+  sds_secs: 4294967295
+  ls_secs: 300
+  min_wake_secs: 10
+}
+
+
+1/9/26 6:14:24 PM [Config POSITION]
+position {
+  position_broadcast_secs: 900
+  position_broadcast_smart_enabled: true
+  gps_update_interval: 120
+  position_flags: 811
+  broadcast_smart_minimum_distance: 100
+  broadcast_smart_minimum_interval_secs: 30
+  gps_mode: NOT_PRESENT
+}
+
+
+1/9/26 6:14:24 PM [Config DEVICE]
+device {
+  node_info_broadcast_secs: 10800
+  tzdef: "GMT-4"
+}
+
+
+1/9/26 6:14:24 PM [Channel]
+index: 7
+settings {
+}
+
+
+1/9/26 6:14:24 PM [Channel]
+index: 6
+settings {
+}
+
+
+1/9/26 6:14:24 PM [Channel]
+index: 5
+settings {
+}
+
+
+1/9/26 6:14:24 PM [Channel]
+index: 4
+settings {
+}
+
+
+1/9/26 6:14:24 PM [Channel]
+index: 3
+settings {
+}
+
+
+1/9/26 6:14:24 PM [Channel]
+index: 2
+settings {
+}
+
+
+1/9/26 6:14:24 PM [Channel]
+index: 1
+settings {
+}
+
+
+1/9/26 6:14:24 PM [Channel]
+settings {
+  psk: "\001"
+  module_settings {
+    position_precision: 13
+  }
+}
+role: PRIMARY
+
+
+1/9/26 6:14:24 PM [DeviceMetadata]
+firmware_version: "2.7.18.70f909d71"
+device_state_version: 24
+canShutdown: true
+hasWifi: true
+hasBluetooth: true
+position_flags: 811
+hw_model: PRIVATE_HW
+hasPKC: true
+excluded_modules: 1344
+
+
+1/9/26 6:14:24 PM [NodeInfo]
+num: 1421556776 (!54bb3c28)
+user {
+  id: "!54bb3c28"
+  long_name: "Meshtastic 3c28"
+  short_name: "3c28"
+  macaddr: "4\224T\273<("
+  hw_model: PRIVATE_HW
+  public_key: "-\276\246\vGW\263CE(\200%C\376\250\362\373N\336!\360\364}=\246\006\267\237\274*\251\t"
+  is_unmessagable: false
+}
+position {
+  latitude_i: 407923167
+  longitude_i: 438592179
+  altitude: 1549
+  time: 1767968062
+  location_source: LOC_EXTERNAL
+}
+last_heard: 1767968062
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 781
+}
+is_favorite: true
+
+
+1/9/26 6:14:24 PM [DeviceUIConfig]
+screen_brightness: 153
+screen_timeout: 30
+
+
+1/9/26 6:14:24 PM [MyNodeInfo]
+my_node_num: 1421556776 (!54bb3c28)
+reboot_count: 78
+min_app_version: 30200
+pio_env: "l15"
+nodedb_count: 1
+
+
+1/9/26 3:35:20 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881783
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rpjP\030\025\335^$\032\030\214\f%\366\347`i(\003H\312\030x\000\200\001\232\002"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923312
+longitude_i: 438591197
+altitude: 1548
+time: 1767958518
+location_source: LOC_EXTERNAL
+altitude_hae: 1573
+ground_speed: 0
+ground_track: 282
+
+
+}
+
+1/9/26 3:34:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3732098670
+rx_time: 1767958486
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\326\347`i\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\321\005"
+}
+
+Decoded Payload:
+{
+time: 1767958486
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 721
+}
+
+
+}
+
+1/9/26 3:34:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881782
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\337iP\030\025\263b$\032\030\215\f%\326\347`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923167
+longitude_i: 438592179
+altitude: 1549
+time: 1767958486
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:34:17 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881781
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r%jP\030\025\262b$\032\030\215\f%\270\347`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923237
+longitude_i: 438592178
+altitude: 1549
+time: 1767958456
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:33:48 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 589256301
+rx_time: 1767958426
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\232\347`i\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\225\005"
+}
+
+Decoded Payload:
+{
+time: 1767958426
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 661
+}
+
+
+}
+
+1/9/26 3:33:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881780
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\332iP\030\025\347b$\032\030\215\f%\231\347`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923162
+longitude_i: 438592231
+altitude: 1549
+time: 1767958425
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:33:13 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881779
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\024jP\030\025\311b$\032\030\215\f%y\347`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923220
+longitude_i: 438592201
+altitude: 1549
+time: 1767958393
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:32:47 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 530187884
+rx_time: 1767958366
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r^\347`i\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\331\004"
+}
+
+Decoded Payload:
+{
+time: 1767958366
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 601
+}
+
+
+}
+
+1/9/26 3:32:43 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881778
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r\023jP\030\025\316b$\032\030\215\f%[\347`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923219
+longitude_i: 438592206
+altitude: 1549
+time: 1767958363
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:32:12 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881777
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rhjP\030\025\312b$\032\030\215\f%;\347`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923304
+longitude_i: 438592202
+altitude: 1549
+time: 1767958331
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:31:47 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 3768797803
+rx_time: 1767958306
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\"\347`i\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\235\004"
+}
+
+Decoded Payload:
+{
+time: 1767958306
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 541
+}
+
+
+}
+
+1/9/26 3:31:41 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881776
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rdjP\030\025\320b$\032\030\215\f%\033\347`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923300
+longitude_i: 438592208
+altitude: 1549
+time: 1767958299
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:30:47 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1277898346
+rx_time: 1767958246
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\346\346`i\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\341\003"
+}
+
+Decoded Payload:
+{
+time: 1767958246
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 481
+}
+
+
+}
+
+1/9/26 3:30:45 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881775
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\rjjP\030\025\344b$\032\030\215\f%\345\346`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923306
+longitude_i: 438592228
+altitude: 1549
+time: 1767958245
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:30:18 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881774
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r9jP\030\025\320b$\032\030\215\f%\312\346`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923257
+longitude_i: 438592208
+altitude: 1549
+time: 1767958218
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:29:47 PM [Packet]
+from: 1421556776 (!54bb3c28)
+to: 4294967295 (!ffffffff)
+id: 1969512041
+rx_time: 1767958186
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: TELEMETRY_APP
+  payload: "\r\252\346`i\022\024\be\025\000\000\000\000\035\000\000\000\000%\375\365;=(\245\003"
+}
+
+Decoded Payload:
+{
+time: 1767958186
+device_metrics {
+  battery_level: 101
+  voltage: 0.0
+  channel_utilization: 0.0
+  air_util_tx: 0.04588889
+  uptime_seconds: 421
+}
+
+
+}
+
+1/9/26 3:29:46 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881773
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r$jP\030\025\326b$\032\030\215\f%\251\346`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923236
+longitude_i: 438592214
+altitude: 1549
+time: 1767958185
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
+1/9/26 3:29:15 PM [Packet]
+to: 1421556776 (!54bb3c28)
+id: 1817881772
+hop_limit: 3
+priority: BACKGROUND
+decoded {
+  portnum: POSITION_APP
+  payload: "\r*jP\030\025\331b$\032\030\215\f%\212\346`i(\003H\314\030x\000\200\001\000"
+}
+
+Decoded Payload:
+{
+latitude_i: 407923242
+longitude_i: 438592217
+altitude: 1549
+time: 1767958154
+location_source: LOC_EXTERNAL
+altitude_hae: 1574
+ground_speed: 0
+ground_track: 0
+
+
+}
+
